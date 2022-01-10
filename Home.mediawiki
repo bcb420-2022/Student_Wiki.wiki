@@ -19,6 +19,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Yijia Chen
 | https://github.com/bcb420-2022/Yijia_Chen/wiki
 | https://github.com/bcb420-2022/Yijia_Chen
+|-
+| Kevin Gao
+| https://github.com/bcb420-2022/Kevin_Gao/wiki
+| https://github.com/bcb420-2022/Kevin_Gao
 |}
 
 
