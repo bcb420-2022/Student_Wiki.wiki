@@ -23,6 +23,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Kevin Gao
 | https://github.com/bcb420-2022/Kevin_Gao/wiki
 | https://github.com/bcb420-2022/Kevin_Gao
+|-
+| Xinyi Xu
+| https://github.com/bcb420-2022/Xinyi_Xu/wiki
+| https://github.com/bcb420-2022/Xinyi_Xu
 |}
 
 
