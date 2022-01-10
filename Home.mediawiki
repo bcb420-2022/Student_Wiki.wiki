@@ -27,6 +27,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Xinyi Xu
 | https://github.com/bcb420-2022/Xinyi_Xu/wiki
 | https://github.com/bcb420-2022/Xinyi_Xu
+|-
+| Emiliya Stolyarova
+| https://github.com/bcb420-2022/Emiliya_Stolyarova/wiki
+| https://github.com/bcb420-2022/Emiliya_Stolyarova
 |}
 
 
