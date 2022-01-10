@@ -31,6 +31,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Emiliya Stolyarova
 | https://github.com/bcb420-2022/Emiliya_Stolyarova/wiki
 | https://github.com/bcb420-2022/Emiliya_Stolyarova
+|-
+| Yuewei Wang
+| https://github.com/bcb420-2022/Yuewei_Wang/wiki
+| https://github.com/bcb420-2022/Yuewei_Wang
 |}
 
 
