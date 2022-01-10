@@ -35,6 +35,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Yuewei Wang
 | https://github.com/bcb420-2022/Yuewei_Wang/wiki
 | https://github.com/bcb420-2022/Yuewei_Wang
+|-
+| Jerrie Feng
+| https://github.com/bcb420-2022/Jerrie_Feng/wiki
+| https://github.com/bcb420-2022/Jerrie_Feng
 |}
 
 
