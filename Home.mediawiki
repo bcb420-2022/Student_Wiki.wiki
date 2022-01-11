@@ -44,6 +44,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2022/Mengyi_Shu/wiki
 | https://github.com/bcb420-2022/Mengyi_Shu
 |-
+|-
+| Advait Sridhar
+| https://github.com/bcb420-2022/Advait_Sridhar/wiki
+| https://github.com/bcb420-2022/Advait_Sridhar
+|-
 |}
 
 
