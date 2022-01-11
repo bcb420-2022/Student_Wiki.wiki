@@ -39,6 +39,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | Jerrie Feng
 | https://github.com/bcb420-2022/Jerrie_Feng/wiki
 | https://github.com/bcb420-2022/Jerrie_Feng
+|-
+| Mengyi Shu
+| https://github.com/bcb420-2022/Mengyi_Shu/wiki
+| https://github.com/bcb420-2022/Mengyi_Shu
+|-
 |}
 
 
