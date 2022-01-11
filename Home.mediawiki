@@ -60,6 +60,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Terrence Amponsah
 | https://github.com/bcb420-2022/Terrence_Amponsah/wiki
 | https://github.com/bcb420-2022/Terrence_Amponsah
+|-
+| Luomeng Tan
+| https://github.com/bcb420-2022/Luomeng_Tan/wiki
+| https://github.com/bcb420-2022/Luomeng_Tan
 |}
 
 
