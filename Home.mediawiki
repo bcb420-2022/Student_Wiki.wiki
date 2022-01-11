@@ -73,6 +73,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2022/Kevin_Li/wiki
 | https://github.com/bcb420-2022/Kevin_Zhu
 |-
+| Daniel Heydari
+| https://github.com/bcb420-2022/Daniel_Heydari/wiki
+| https://github.com/bcb420-2022/Daniel_Heydari
+|-
 |}
 
 
