@@ -80,6 +80,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Kairen Chen
 | https://github.com/bcb420-2022/Kairen_Chen/wiki
 | https://github.com/bcb420-2022/Kairen_Chen
+|-
+| Yinni Kuang
+| https://github.com/bcb420-2022/Karen_Kuang/wiki
+| https://github.com/bcb420-2022/Karen_Kuang
 |}
 
 
