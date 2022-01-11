@@ -53,6 +53,9 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2022/Kuai_Yu/wiki
 | https://github.com/bcb420-2022/Kuai_Yu
 |-
+| Erik Ensminger 
+| https://github.com/bcb420-2022/Erik_Ensminger/wiki
+| https://github.com/bcb420-2022/Erik_Ensminger
 |}
 
 
