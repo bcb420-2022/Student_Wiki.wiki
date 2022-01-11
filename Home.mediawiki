@@ -64,6 +64,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Luomeng Tan
 | https://github.com/bcb420-2022/Luomeng_Tan/wiki
 | https://github.com/bcb420-2022/Luomeng_Tan
+|-
+| Kevin Li
+| https://github.com/bcb420-2022/Kevin_Li/wiki
+| https://github.com/bcb420-2022/Kevin_Li
 |}
 
 
