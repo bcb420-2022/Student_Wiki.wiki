@@ -77,6 +77,9 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2022/Daniel_Heydari/wiki
 | https://github.com/bcb420-2022/Daniel_Heydari
 |-
+| Kairen Chen
+| https://github.com/bcb420-2022/Kairen_Chen/wiki
+| https://github.com/bcb420-2022/Kairen_Chen
 |}
 
 
