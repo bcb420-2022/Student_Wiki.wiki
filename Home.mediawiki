@@ -88,6 +88,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Zhaojing Chen
 | https://github.com/bcb420-2022/Zhaojing_Chen/wiki
 | https://github.com/bcb420-2022/Zhaojing_Chen
+|-
+| Karyn Komatsu
+| https://github.com/bcb420-2022/Karyn_Komatsu/wiki
+| https://github.com/bcb420-2022/Karyn_Komatsu
 |}
 
 
