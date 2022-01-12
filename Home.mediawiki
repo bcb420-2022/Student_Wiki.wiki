@@ -92,6 +92,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Karyn Komatsu
 | https://github.com/bcb420-2022/Karyn_Komatsu/wiki
 | https://github.com/bcb420-2022/Karyn_Komatsu
+|-
+| Xiaolin Zhou
+| https://github.com/bcb420-2022/Xiaolin_Zhou/wiki
+| https://github.com/bcb420-2022/Xiaolin_Zhou
 |}
 
 
