@@ -104,7 +104,12 @@ This repository wiki will be the main location for wiki updates by students in t
 | Xin Zhi Fang
 | https://github.com/bcb420-2022/XinZhi_Fang/wiki
 | https://github.com/bcb420-2022/XinZhi_Fang
-|}
+|-
+| Casey Hon
+| https://github.com/bcb420-2022/Casey_Hon/wiki
+| https://github.com/bcb420-2022/Casey_Hon
+| 
+}
 
 
 == Assignment #1 - Sign up page ==
