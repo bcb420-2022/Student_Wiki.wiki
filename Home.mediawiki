@@ -100,6 +100,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Juan De Los Rios
 | https://github.com/bcb420-2022/Juan_De_Los_Rios/wiki
 | https://github.com/bcb420-2022/Juan_De_Los_Rios
+|-
 | Xin Zhi Fang
 | https://github.com/bcb420-2022/XinZhi_Fang/wiki
 | https://github.com/bcb420-2022/XinZhi_Fang
