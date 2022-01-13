@@ -113,6 +113,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2022/Sabbir_Hossain/wiki
 | https://github.com/bcb420-2022/Sabbir_Hossain
 |-
+| Aryan Ahmad
+| https://github.com/bcb420-2022/Aryan_Ahmad/wiki
+| https://github.com/bcb420-2022/Aryan_Ahmad
+|-
 }
 
 
