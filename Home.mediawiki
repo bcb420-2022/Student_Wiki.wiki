@@ -148,6 +148,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Jeffrey Chen
 | https://github.com/bcb420-2022/Jeffrey_Chen/wiki
 | https://github.com/bcb420-2022/Jeffrey_Chen
+|- 
+| Ruicong Zong 
+| https://github.com/bcb420-2022/Ruicong_Zong/wiki
+| https://github.com/bcb420-2022/Ruicong_Zong
 |}
 
 
