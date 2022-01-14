@@ -160,6 +160,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Yuzi Li
 | https://github.com/bcb420-2022/Yuzi_Li/wiki
 | https://github.com/bcb420-2022/Yuzi_Li
+|- 
+| Evgeniya Gorobets
+| https://github.com/bcb420-2022/Evgeniya_Gorobets/wiki
+| https://github.com/bcb420-2022/Evgeniya_Gorobets
 |}
 
 
