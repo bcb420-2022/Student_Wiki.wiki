@@ -117,6 +117,9 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2022/Aryan_Ahmad/wiki
 | https://github.com/bcb420-2022/Aryan_Ahmad
 |-
+| Sean (Dae-won) Gong
+| https://github.com/bcb420-2022/Sean_Gong/wiki
+| https://github.com/bcb420-2022/Sean_Gong
 |}
 
 
