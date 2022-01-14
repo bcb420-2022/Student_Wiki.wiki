@@ -140,6 +140,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Inika Prasad
 | https://github.com/bcb420-2022/Inika_Prasad/wiki
 | https://github.com/bcb420-2022/Inika_Prasad
+|- 
+| Jeffrey Chen
+| https://github.com/bcb420-2022/Jeffrey_Chen/wiki
+| https://github.com/bcb420-2022/Jeffrey_Chen
 |}
 
 
