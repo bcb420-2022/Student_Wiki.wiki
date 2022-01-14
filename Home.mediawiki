@@ -136,6 +136,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Luka Trkla
 | https://github.com/bcb420-2022/Luka_Trkla/wiki
 | https://github.com/bcb420-2022/Luka_Trkla
+|-
+| Inika Prasad
+| https://github.com/bcb420-2022/Inika_Prasad/wiki
+| https://github.com/bcb420-2022/Inika_Prasad
 |}
 
 
