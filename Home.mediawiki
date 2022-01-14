@@ -156,6 +156,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Yue Zhou
 | https://github.com/bcb420-2022/Yue_Zhou/wiki
 | https://github.com/bcb420-2022/Yue_Zhou
+|- 
+| Yuzi Li
+| https://github.com/bcb420-2022/Yuzi_Li/wiki
+| https://github.com/bcb420-2022/Yuzi_Li
 |}
 
 
