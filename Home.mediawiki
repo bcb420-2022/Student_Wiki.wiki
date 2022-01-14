@@ -16,6 +16,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2022/ExampleStudent/wiki
 | https://github.com/bcb420-2022/ExampleStudent
 |-
+| Tianyan Zhou
+| https://github.com/bcb420-2022/Tianyan_Zhou/wiki
+| https://github.com/bcb420-2022/Tianyan_Zhou
+|-
 | Yijia Chen
 | https://github.com/bcb420-2022/Yijia_Chen/wiki
 | https://github.com/bcb420-2022/Yijia_Chen
