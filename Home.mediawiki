@@ -124,6 +124,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Jedid Ahn
 | https://github.com/bcb420-2022/Jedid_Ahn/wiki
 | https://github.com/bcb420-2022/Jedid_Ahn
+|-
+| Rochelle (Ruoxuan) Wang
+| https://github.com/bcb420-2022/RuoXuan_Wang/wiki
+| https://github.com/bcb420-2022/RuoXuan_Wang
 |}
 
 
