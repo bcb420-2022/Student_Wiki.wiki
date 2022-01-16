@@ -164,6 +164,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Evgeniya Gorobets
 | https://github.com/bcb420-2022/Evgeniya_Gorobets/wiki
 | https://github.com/bcb420-2022/Evgeniya_Gorobets
+|- 
+| Kevin Lu
+| https://github.com/bcb420-2022/Kevin_Lu/wiki
+| https://github.com/bcb420-2022/Kevin_Lu
 |}
 
 
