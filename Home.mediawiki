@@ -16,98 +16,69 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2022/ExampleStudent/wiki
 | https://github.com/bcb420-2022/ExampleStudent
 |-
-| Tianyan Zhou
-| https://github.com/bcb420-2022/Tianyan_Zhou/wiki
-| https://github.com/bcb420-2022/Tianyan_Zhou
+| Aryan Ahmad
+| https://github.com/bcb420-2022/Aryan_Ahmad/wiki
+| https://github.com/bcb420-2022/Aryan_Ahmad
 |-
-| Yijia Chen
-| https://github.com/bcb420-2022/Yijia_Chen/wiki
-| https://github.com/bcb420-2022/Yijia_Chen
-|-
-| Kevin Gao
-| https://github.com/bcb420-2022/Kevin_Gao/wiki
-| https://github.com/bcb420-2022/Kevin_Gao
-|-
-| Xinyi Xu
-| https://github.com/bcb420-2022/Xinyi_Xu/wiki
-| https://github.com/bcb420-2022/Xinyi_Xu
-|-
-| Emiliya Stolyarova
-| https://github.com/bcb420-2022/Emiliya_Stolyarova/wiki
-| https://github.com/bcb420-2022/Emiliya_Stolyarova
-|-
-| Yuewei Wang
-| https://github.com/bcb420-2022/Yuewei_Wang/wiki
-| https://github.com/bcb420-2022/Yuewei_Wang
-|-
-| Jerrie Feng
-| https://github.com/bcb420-2022/Jerrie_Feng/wiki
-| https://github.com/bcb420-2022/Jerrie_Feng
-|-
-| Mengyi Shu
-| https://github.com/bcb420-2022/Mengyi_Shu/wiki
-| https://github.com/bcb420-2022/Mengyi_Shu
-|-
-|-
-| Advait Sridhar
-| https://github.com/bcb420-2022/Advait_Sridhar/wiki
-| https://github.com/bcb420-2022/Advait_Sridhar
-|-
-| Kuai Yu
-| https://github.com/bcb420-2022/Kuai_Yu/wiki
-| https://github.com/bcb420-2022/Kuai_Yu
-|-
-| Erik Ensminger 
-| https://github.com/bcb420-2022/Erik_Ensminger/wiki
-| https://github.com/bcb420-2022/Erik_Ensminger
+| Jedid Ahn
+| https://github.com/bcb420-2022/Jedid_Ahn/wiki
+| https://github.com/bcb420-2022/Jedid_Ahn
 |-
 | Terrence Amponsah
 | https://github.com/bcb420-2022/Terrence_Amponsah/wiki
 | https://github.com/bcb420-2022/Terrence_Amponsah
 |-
-| Luomeng Tan
-| https://github.com/bcb420-2022/Luomeng_Tan/wiki
-| https://github.com/bcb420-2022/Luomeng_Tan
-|-
-| Kevin Li
-| https://github.com/bcb420-2022/Kevin_Zhu/wiki
-| https://github.com/bcb420-2022/Kevin_Li
-|-
-| Kevin Zhu
-| https://github.com/bcb420-2022/Kevin_Li/wiki
-| https://github.com/bcb420-2022/Kevin_Zhu
-|-
-| Daniel Heydari
-| https://github.com/bcb420-2022/Daniel_Heydari/wiki
-| https://github.com/bcb420-2022/Daniel_Heydari
-|-
+| Jeffrey Chen
+| https://github.com/bcb420-2022/Jeffrey_Chen/wiki
+| https://github.com/bcb420-2022/Jeffrey_Chen
+|- 
 | Kairen Chen
 | https://github.com/bcb420-2022/Kairen_Chen/wiki
 | https://github.com/bcb420-2022/Kairen_Chen
 |-
-| Yinni Kuang
-| https://github.com/bcb420-2022/Karen_Kuang/wiki
-| https://github.com/bcb420-2022/Karen_Kuang
+| Yijia Chen
+| https://github.com/bcb420-2022/Yijia_Chen/wiki
+| https://github.com/bcb420-2022/Yijia_Chen
 |-
 | Zhaojing Chen
 | https://github.com/bcb420-2022/Zhaojing_Chen/wiki
 | https://github.com/bcb420-2022/Zhaojing_Chen
 |-
-| Karyn Komatsu
-| https://github.com/bcb420-2022/Karyn_Komatsu/wiki
-| https://github.com/bcb420-2022/Karyn_Komatsu
-|-
-| Xiaolin Zhou
-| https://github.com/bcb420-2022/Xiaolin_Zhou/wiki
-| https://github.com/bcb420-2022/Xiaolin_Zhou
-|-
 | Juan De Los Rios
 | https://github.com/bcb420-2022/Juan_De_Los_Rios/wiki
 | https://github.com/bcb420-2022/Juan_De_Los_Rios
 |-
+| Erik Ensminger 
+| https://github.com/bcb420-2022/Erik_Ensminger/wiki
+| https://github.com/bcb420-2022/Erik_Ensminger
+|-
 | Xin Zhi Fang
 | https://github.com/bcb420-2022/XinZhi_Fang/wiki
 | https://github.com/bcb420-2022/XinZhi_Fang
+|-
+| Jerrie Feng
+| https://github.com/bcb420-2022/Jerrie_Feng/wiki
+| https://github.com/bcb420-2022/Jerrie_Feng
+|-
+| Kevin Gao
+| https://github.com/bcb420-2022/Kevin_Gao/wiki
+| https://github.com/bcb420-2022/Kevin_Gao
+|-
+| Sean (Dae-won) Gong
+| https://github.com/bcb420-2022/Sean_Gong/wiki
+| https://github.com/bcb420-2022/Sean_Gong
+|-
+| Evgeniya Gorobets
+| https://github.com/bcb420-2022/Evgeniya_Gorobets/wiki
+| https://github.com/bcb420-2022/Evgeniya_Gorobets
+|- 
+| Kara Han
+| https://github.com/bcb420-2022/Kara_Han/wiki
+| https://github.com/bcb420-2022/Kara_Han
+|-
+| Daniel Heydari
+| https://github.com/bcb420-2022/Daniel_Heydari/wiki
+| https://github.com/bcb420-2022/Daniel_Heydari
 |-
 | Casey Hon
 | https://github.com/bcb420-2022/Casey_Hon/wiki
@@ -117,61 +88,89 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2022/Sabbir_Hossain/wiki
 | https://github.com/bcb420-2022/Sabbir_Hossain
 |-
-| Aryan Ahmad
-| https://github.com/bcb420-2022/Aryan_Ahmad/wiki
-| https://github.com/bcb420-2022/Aryan_Ahmad
+| Karyn Komatsu
+| https://github.com/bcb420-2022/Karyn_Komatsu/wiki
+| https://github.com/bcb420-2022/Karyn_Komatsu
 |-
-| Sean (Dae-won) Gong
-| https://github.com/bcb420-2022/Sean_Gong/wiki
-| https://github.com/bcb420-2022/Sean_Gong
+| Yinni Kuang
+| https://github.com/bcb420-2022/Karen_Kuang/wiki
+| https://github.com/bcb420-2022/Karen_Kuang
 |-
-| Jedid Ahn
-| https://github.com/bcb420-2022/Jedid_Ahn/wiki
-| https://github.com/bcb420-2022/Jedid_Ahn
-|-
-| Rochelle (Ruoxuan) Wang
-| https://github.com/bcb420-2022/RuoXuan_Wang/wiki
-| https://github.com/bcb420-2022/RuoXuan_Wang
-|-
-| Kara Han
-| https://github.com/bcb420-2022/Kara_Han/wiki
-| https://github.com/bcb420-2022/Kara_Han
-|-
-| Luka Trkla
-| https://github.com/bcb420-2022/Luka_Trkla/wiki
-| https://github.com/bcb420-2022/Luka_Trkla
-|-
-| Inika Prasad
-| https://github.com/bcb420-2022/Inika_Prasad/wiki
-| https://github.com/bcb420-2022/Inika_Prasad
-|- 
-| Jeffrey Chen
-| https://github.com/bcb420-2022/Jeffrey_Chen/wiki
-| https://github.com/bcb420-2022/Jeffrey_Chen
-|- 
-| Ruicong Zong 
-| https://github.com/bcb420-2022/Ruicong_Zong/wiki
-| https://github.com/bcb420-2022/Ruicong_Zong
-|- 
-| Yue Zhou
-| https://github.com/bcb420-2022/Yue_Zhou/wiki
-| https://github.com/bcb420-2022/Yue_Zhou
+| Kevin Li
+| https://github.com/bcb420-2022/Kevin_Zhu/wiki
+| https://github.com/bcb420-2022/Kevin_Li
 |- 
 | Yuzi Li
 | https://github.com/bcb420-2022/Yuzi_Li/wiki
 | https://github.com/bcb420-2022/Yuzi_Li
 |- 
-| Evgeniya Gorobets
-| https://github.com/bcb420-2022/Evgeniya_Gorobets/wiki
-| https://github.com/bcb420-2022/Evgeniya_Gorobets
-|- 
 | Kevin Lu
 | https://github.com/bcb420-2022/Kevin_Lu/wiki
 | https://github.com/bcb420-2022/Kevin_Lu
 |-
+| Inika Prasad
+| https://github.com/bcb420-2022/Inika_Prasad/wiki
+| https://github.com/bcb420-2022/Inika_Prasad
+|- 
+| Mengyi Shu
+| https://github.com/bcb420-2022/Mengyi_Shu/wiki
+| https://github.com/bcb420-2022/Mengyi_Shu
+|-
 | Li Quan Soh
 | https://github.com/bcb420-2022/Li_Soh/wiki
 | https://github.com/bcb420-2022/Li_Soh
+|-
+| Advait Sridhar
+| https://github.com/bcb420-2022/Advait_Sridhar/wiki
+| https://github.com/bcb420-2022/Advait_Sridhar
+|-
+| Emiliya Stolyarova
+| https://github.com/bcb420-2022/Emiliya_Stolyarova/wiki
+| https://github.com/bcb420-2022/Emiliya_Stolyarova
+|-
+| Luomeng Tan
+| https://github.com/bcb420-2022/Luomeng_Tan/wiki
+| https://github.com/bcb420-2022/Luomeng_Tan
+|-
+| Luka Trkla
+| https://github.com/bcb420-2022/Luka_Trkla/wiki
+| https://github.com/bcb420-2022/Luka_Trkla
+|-
+| Rochelle (Ruoxuan) Wang
+| https://github.com/bcb420-2022/RuoXuan_Wang/wiki
+| https://github.com/bcb420-2022/RuoXuan_Wang
+|-
+| Yuewei Wang
+| https://github.com/bcb420-2022/Yuewei_Wang/wiki
+| https://github.com/bcb420-2022/Yuewei_Wang
+|-
+| Xinyi Xu
+| https://github.com/bcb420-2022/Xinyi_Xu/wiki
+| https://github.com/bcb420-2022/Xinyi_Xu
+|-
+| Kuai Yu
+| https://github.com/bcb420-2022/Kuai_Yu/wiki
+| https://github.com/bcb420-2022/Kuai_Yu
+|-
+| Tianyan Zhou
+| https://github.com/bcb420-2022/Tianyan_Zhou/wiki
+| https://github.com/bcb420-2022/Tianyan_Zhou
+|-
+| Xiaolin Zhou
+| https://github.com/bcb420-2022/Xiaolin_Zhou/wiki
+| https://github.com/bcb420-2022/Xiaolin_Zhou
+|-
+| Yue Zhou
+| https://github.com/bcb420-2022/Yue_Zhou/wiki
+| https://github.com/bcb420-2022/Yue_Zhou
+|-
+| Kevin Zhu
+| https://github.com/bcb420-2022/Kevin_Li/wiki
+| https://github.com/bcb420-2022/Kevin_Zhu
+|-
+| Ruicong Zong 
+| https://github.com/bcb420-2022/Ruicong_Zong/wiki
+| https://github.com/bcb420-2022/Ruicong_Zong
 |}
 
 
