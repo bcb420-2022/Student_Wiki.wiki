@@ -168,6 +168,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Kevin Lu
 | https://github.com/bcb420-2022/Kevin_Lu/wiki
 | https://github.com/bcb420-2022/Kevin_Lu
+|-
+| Li Quan Soh
+| https://github.com/bcb420-2022/Li_Soh/wiki
+| https://github.com/bcb420-2022/Li_Soh
 |}
 
 
