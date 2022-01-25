@@ -183,6 +183,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Kilicali Isildayancan
 | https://github.com/bcb420-2022/Kilicali_Isildayancan/wiki
 | https://github.com/bcb420-2022/Kilicali_Isildayancan
+|-
+| Anna Teresa Lai
+| https://github.com/bcb420-2022/Anna_Lai/wiki
+| https://github.com/bcb420-2022/Anna_Lai
 |}
 
 
