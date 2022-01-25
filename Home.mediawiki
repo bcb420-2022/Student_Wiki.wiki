@@ -108,6 +108,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2022/Kevin_Lu/wiki
 | https://github.com/bcb420-2022/Kevin_Lu
 |-
+| Abdula Maher
+| https://github.com/bcb420-2022/Abdula_Maher/wiki
+| https://github.com/bcb420-2022/Abdula_Maher
+|-
 | Inika Prasad
 | https://github.com/bcb420-2022/Inika_Prasad/wiki
 | https://github.com/bcb420-2022/Inika_Prasad
