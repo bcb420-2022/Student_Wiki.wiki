@@ -202,6 +202,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70072 GSE70072]
 | Apoptosis enhancing drugs overcome innate platinum resistance in CA125 negative tumor initiating populations of high grade serous ovarian cancer
 |
+|-
+| Emiliya Stolyarova
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE137755 GSE137755]
+| FBP2 inhibits sarcoma progression by restraining mitochondrial biogenesis
+|
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
