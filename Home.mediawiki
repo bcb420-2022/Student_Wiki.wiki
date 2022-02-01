@@ -206,7 +206,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Emiliya Stolyarova
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE137755 GSE137755]
 | FBP2 inhibits sarcoma progression by restraining mitochondrial biogenesis
-|
+|✓ Looks good.
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
