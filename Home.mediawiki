@@ -88,6 +88,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2022/Sabbir_Hossain/wiki
 | https://github.com/bcb420-2022/Sabbir_Hossain
 |-
+| Kilicali Isildayancan
+| https://github.com/bcb420-2022/Kilicali_Isildayancan/wiki
+| https://github.com/bcb420-2022/Kilicali_Isildayancan
+|-
 | Karyn Komatsu
 | https://github.com/bcb420-2022/Karyn_Komatsu/wiki
 | https://github.com/bcb420-2022/Karyn_Komatsu
@@ -95,6 +99,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Yinni Kuang
 | https://github.com/bcb420-2022/Karen_Kuang/wiki
 | https://github.com/bcb420-2022/Karen_Kuang
+|-
+| Anna Teresa Lai
+| https://github.com/bcb420-2022/Anna_Lai/wiki
+| https://github.com/bcb420-2022/Anna_Lai
 |-
 | Kevin Li
 | https://github.com/bcb420-2022/Kevin_Zhu/wiki
@@ -179,14 +187,6 @@ This repository wiki will be the main location for wiki updates by students in t
 | Ruicong Zong 
 | https://github.com/bcb420-2022/Ruicong_Zong/wiki
 | https://github.com/bcb420-2022/Ruicong_Zong
-|-
-| Kilicali Isildayancan
-| https://github.com/bcb420-2022/Kilicali_Isildayancan/wiki
-| https://github.com/bcb420-2022/Kilicali_Isildayancan
-|-
-| Anna Teresa Lai
-| https://github.com/bcb420-2022/Anna_Lai/wiki
-| https://github.com/bcb420-2022/Anna_Lai
 |}
 
 
