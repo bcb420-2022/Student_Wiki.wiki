@@ -218,6 +218,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | Skeletal muscle transcriptome in healthy aging 
 |
 |-
+| Kilicali Isildayancan
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE134782 GSE134782]
+| Gene expression profiles in HMC3 cells after exposure to ketamine or its active metabolites: 2R6R-HNK and 2S6S-HNK
+|
+|-
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
