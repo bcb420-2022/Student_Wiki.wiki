@@ -212,7 +212,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Juan De Los Rios
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166847 GSE166847]
 | Analysis of the transcriptome and DNA methylome in response to acute and recurrent low glucose in human primary astrocytes (RNA-Seq)
-|✓ Looks good.
+|-
+| Yinni Kuang
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164471 GSE164471]
+| Skeletal muscle transcriptome in healthy aging 
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
