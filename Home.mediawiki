@@ -236,6 +236,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152641 GSE152641]
 | Transcriptomic Similarities and Differences in Host Response between SARS-CoV-2 and Other Viral Infection (changed 2022/2/7 11:08AM)
 | Number of replicates does not look sufficient.  Missing publication reference. Is there a counts file available for this dataset?  (Looks like on GEO they only have the RAW file)
+|-
+| Kairen Chen
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152939 GSE152939]
+| Gene therapy of dominant CRX-Leber congenital amaurosis using patient retinal organoids I
+|
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
