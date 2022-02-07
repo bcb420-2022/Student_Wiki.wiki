@@ -233,8 +233,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | Is there a counts file available for this dataset?  (Looks like on GEO they only have the RAW file)
 |-
 | Xinyi Xu
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120079 GSE120079]
-| Next-generation sequencing facilitates quantitative analysis of the transcriptomes of FOXG1 100% dosage, FOXG1 60% dosage, FOXG1 30% dosage, and FOXG1 0% dosage GABA interneurons derived from human embryonic stem cells
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153931 GSE153931]
+| Severely ill COVID-19 patients display impaired exhaustion features in SARS-CoV-2-reactive CD8+ T cells (changed 2022/2/7 11AM)
 | Number of replicates does not look sufficient.  Missing publication reference. Is there a counts file available for this dataset?  (Looks like on GEO they only have the RAW file)
 |}
 
