@@ -233,8 +233,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Xinyi Xu
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165899 GSE165899]
-| Effect of IMD-0354 on gene expression in melanoma A375 cells
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120079 GSE120079]
+| Next-generation sequencing facilitates quantitative analysis of the transcriptomes of FOXG1 100% dosage, FOXG1 60% dosage, FOXG1 30% dosage, and FOXG1 0% dosage GABA interneurons derived from human embryonic stem cells
 |
 |}
 
