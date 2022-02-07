@@ -220,7 +220,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Yinni Kuang
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164471 GSE164471]
 | Skeletal muscle transcriptome in healthy aging (https://www.nature.com/articles/s41467-021-22168-2) 
-| Is there a publication associated with this dataset?  (it is missing from the GEO record).  Does this study have clearly defined classes to compare?
+| ✓ Looks good.
 |-
 | Kilicali Isildayancan
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE134782 GSE134782]
