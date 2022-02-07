@@ -232,6 +232,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Transcriptome analysis of CD4+ T cells reveals imprint of BACH2 and IFNγ regulation
 |
 |-
+| Xinyi Xu
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165899 GSE165899]
+| Effect of IMD-0354 on gene expression in melanoma A375 cells
+|
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
