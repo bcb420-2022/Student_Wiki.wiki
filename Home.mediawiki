@@ -220,22 +220,22 @@ This repository wiki will be the main location for wiki updates by students in t
 | Yinni Kuang
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164471 GSE164471]
 | Skeletal muscle transcriptome in healthy aging 
-|
+| Is there a publication associated with this dataset?  (it is missing from the GEO record).  Does this study have clearly defined classes to compare?
 |-
 | Kilicali Isildayancan
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE134782 GSE134782]
 | Gene expression profiles in HMC3 cells after exposure to ketamine or its active metabolites: 2R6R-HNK and 2S6S-HNK
-|
+| It is not clear how many samples they are using for this study.  Verify that there are at least 3 biological replicates in each state.
 |-
 | Jedid Ahn
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE69549 GSE69549]
 | Transcriptome analysis of CD4+ T cells reveals imprint of BACH2 and IFNγ regulation
-|
+| Is there a counts file available for this dataset?  (Looks like on GEO they only have the RAW file)
 |-
 | Xinyi Xu
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120079 GSE120079]
 | Next-generation sequencing facilitates quantitative analysis of the transcriptomes of FOXG1 100% dosage, FOXG1 60% dosage, FOXG1 30% dosage, and FOXG1 0% dosage GABA interneurons derived from human embryonic stem cells
-|
+| Number of replicates does not look sufficient.  Missing publication reference. Is there a counts file available for this dataset?  (Looks like on GEO they only have the RAW file)
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
