@@ -227,6 +227,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | Gene expression profiles in HMC3 cells after exposure to ketamine or its active metabolites: 2R6R-HNK and 2S6S-HNK
 |
 |-
+| Jedid Ahn
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE69549 GSE69549]
+| Transcriptome analysis of CD4+ T cells reveals imprint of BACH2 and IFNγ regulation
+|
+|-
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
