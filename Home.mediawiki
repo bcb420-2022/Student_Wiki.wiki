@@ -251,6 +251,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE129943 GSE129943]
 | Transcriptomic of MKD (MUC1 kidney disease) patient compares to normal derived kidney epithelial cells
 | 
+|-
+| Li Quan Soh
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE38823]
+| 	Gene expression profiling of oral cancer cell lines with or without AzC treatment
+|
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
