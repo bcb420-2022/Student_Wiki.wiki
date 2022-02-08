@@ -245,7 +245,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Yuewei Wang
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE85995 GSE85995]
 | Function and hormonal regulation of GATA3 in human first trimester placentation
-| 
+| ✓ Looks good.
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
