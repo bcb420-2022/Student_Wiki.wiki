@@ -230,7 +230,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Jedid Ahn
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE66261 GSE66261]
 | Expression and functions of long noncoding RNAs during human T helper cell differentiation
-| 
+| ✓ Looks good.
 |-
 | Xinyi Xu
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152641 GSE152641]
