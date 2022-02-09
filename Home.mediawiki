@@ -253,8 +253,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | ✓ Looks good.
 |-
 | Li Quan Soh
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE42872]
-| Expression data from BRAFV600E A375 melanoma cells treated with vehicle or vemurafenib (changed/ updated)
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE42872 GSE42872]
+| Expression data from BRAFV600E A375 melanoma cells treated with vehicle or vemurafenib (CHANGED/ UPDATED)
 | This is a microarray study and each cell line only has 2 replicates.
 |-
 | Yijia Chen
