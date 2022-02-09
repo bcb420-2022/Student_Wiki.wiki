@@ -256,6 +256,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE38823]
 | 	Gene expression profiling of oral cancer cell lines with or without AzC treatment
 |
+|-
+| Yijia Chen
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157194 GSE157194]
+| Atopic dermatitis displays stable and dynamic skin transcriptome signatures
+|
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
