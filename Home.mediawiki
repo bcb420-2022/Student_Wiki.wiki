@@ -263,8 +263,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |✓ Looks good.
 |-
 | Jiyun Won
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178521 GSE178521]
-| PRMT5 inhibition increases PD-L1 expression and immunoresistance in lung cancer
+| []
+| 
 | 
 |}
 
