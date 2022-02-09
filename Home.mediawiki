@@ -263,9 +263,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |✓ Looks good.
 |-
 | Jiyun Won
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181093 GSE181093]
-| Microarray analysis of differentially expressed long non-coding RNAs in daidzein-treated lung cancer cells
-| This is a microarray study and they only supply RAW data, no counts.
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE190772 GSE190772]
+| Single cell RNA analysis of breast cancer bone metastases
+| 
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
