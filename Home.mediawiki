@@ -225,7 +225,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Kilicali Isildayancan
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125664 GSE125664]
 | Serotonin-induced hyperactivity in SSRI-resistant major depressive disorder patient-derived neurons
-| 
+| ✓ Looks good.
 |-
 | Jedid Ahn
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE66261 GSE66261]
@@ -250,22 +250,22 @@ This repository wiki will be the main location for wiki updates by students in t
 | Evgeniya Gorobets
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE129943 GSE129943]
 | Transcriptomic of MKD (MUC1 kidney disease) patient compares to normal derived kidney epithelial cells
-| 
+| ✓ Looks good.
 |-
 | Li Quan Soh
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE38823]
 | 	Gene expression profiling of oral cancer cell lines with or without AzC treatment
-|
+| This is a microarray study and each cell line only has 2 replicates.
 |-
 | Yijia Chen
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157194 GSE157194]
 | Atopic dermatitis displays stable and dynamic skin transcriptome signatures
-|
+|✓ Looks good.
 |-
 | Jiyun Won
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181093 GSE181093]
 | Microarray analysis of differentially expressed long non-coding RNAs in daidzein-treated lung cancer cells
-|
+| This is a microarray study and they only supply RAW data, no counts.
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
