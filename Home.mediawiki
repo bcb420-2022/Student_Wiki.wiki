@@ -277,6 +277,16 @@ This repository wiki will be the main location for wiki updates by students in t
 | Clonal evolution patterns in acute myeloid leukemia with NPM1 mutation (RNA-seq data set)
 |✓ Looks good.
 |-
+| Abdula Maher
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE128603 GSE128603] 
+| Clonal evolution patterns in acute myeloid leukemia with NPM1 mutation (RNA-seq data set)
+|✓ Looks good.
+|-
+| Kuai Yu
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141099 GSE141099] 
+| AGO2 mutations impair RNA interference and human neurological development
+|
+|-
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
