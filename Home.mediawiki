@@ -263,9 +263,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |✓ Looks good.
 |-
 | Jiyun Won
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE163025 GSE163025]
-| Splicing factor SRSF1 promotes breast cancer progression via regulating alternative splicing
-| Not enough samples.
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136246 GSE136246]
+| Identification of a targetable KRAS-mutant epithelial population in non-small cell lung cancer
+| 
 |-
 | Erik Ensminger 
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164692 GSE164692] 
