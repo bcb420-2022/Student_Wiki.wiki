@@ -265,6 +265,9 @@ This repository wiki will be the main location for wiki updates by students in t
 | Jiyun Won
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE163025 GSE163025]
 | Splicing factor SRSF1 promotes breast cancer progression via regulating alternative splicing
+|-
+|Erik Ensminger 
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi GSE164692] 
 | 
 |}
 
