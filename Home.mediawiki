@@ -265,15 +265,17 @@ This repository wiki will be the main location for wiki updates by students in t
 | Jiyun Won
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE163025 GSE163025]
 | Splicing factor SRSF1 promotes breast cancer progression via regulating alternative splicing
+| Not enough samples.
 |-
 | Erik Ensminger 
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164692 GSE164692] 
 | Unravelling Heterogeneity of Amplified Human Amniotic Fluid Stem Cells Sub-Populations
-|-
+|✓ Looks good.
 |-
 | Abdula Maher
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE128603 GSE128603] 
 | Clonal evolution patterns in acute myeloid leukemia with NPM1 mutation (RNA-seq data set)
+|✓ Looks good.
 |-
 |}
 
