@@ -287,6 +287,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | SMARCB1 loss interacts with neuronal differentiation state to block maturation and impact cell stability
 |
 |-
+| Luka Trkla
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159559 GSE159559] 
+| FAM83H-AS1 is a non-coding oncogenic driver and therapeutic target of lung adenocarcinoma
+|
+|-
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
