@@ -283,8 +283,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |✓ Looks good.
 |-
 | Kuai Yu
-| 
-| 
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157012 GSE157012] 
+| SMARCB1 loss interacts with neuronal differentiation state to block maturation and impact cell stability
 |
 |-
 |}
