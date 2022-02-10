@@ -283,8 +283,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |✓ Looks good.
 |-
 | Kuai Yu
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141099 GSE141099] 
-| AGO2 mutations impair RNA interference and human neurological development
+| 
+| 
 |
 |-
 |}
