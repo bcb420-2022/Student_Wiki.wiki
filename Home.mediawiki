@@ -255,7 +255,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Li Quan Soh
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178521 GSE178521]
 | PRMT5 inhibition increases PD-L1 expression and immunoresistance in lung cancer (CHANGED)
-| 
+| ✓ Looks good.
 |-
 | Yijia Chen
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157194 GSE157194]
@@ -265,7 +265,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Jiyun Won
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136246 GSE136246]
 | Identification of a targetable KRAS-mutant epithelial population in non-small cell lung cancer
-| 
+| This dataset is Single cell RNASeq data.
 |-
 | Erik Ensminger 
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164692 GSE164692] 
