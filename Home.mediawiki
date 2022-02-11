@@ -307,6 +307,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | PRMT5 inhibition increases PD-L1 expression and immunoresistance in lung cancer
 | 
 |-
+| Kara Han
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196276 GSE196276]
+| CDK4/6 inhibition suppresses p73 phosphorylation and activates DR5 to potentiate chemotherapy and immune checkpoint blockade
+|
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
