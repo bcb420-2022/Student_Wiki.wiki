@@ -302,6 +302,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | The effect of miRNA-135b overexpression on the gene expression profile of LNCaP cells
 | looks fine but this dataset is microarray.  RNASeq data would be better.
 |-
+| Luomeng Tan
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178521 GSE178521]
+| PRMT5 inhibition increases PD-L1 expression and immunoresistance in lung cancer
+| 
+|-
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
