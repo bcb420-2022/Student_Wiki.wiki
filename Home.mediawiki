@@ -298,9 +298,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |✓ Looks good.
 |-
 | Casey Hon
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE45643 GSE45643]
-| Progesterone receptor-B enhances estrogen responsiveness of breast cancer cells via scaffolding PELP1- and estrogen receptor-containing transcription complexes
-| Dataset looks good but it is microarray data.  I would recommend RNA-seq data.
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE57820 GSE57820]
+| The effect of miRNA-135b overexpression on the gene expression profile of LNCaP cells
+| 
 |-
 |}
 
