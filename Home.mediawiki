@@ -300,7 +300,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Casey Hon
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE57820 GSE57820]
 | The effect of miRNA-135b overexpression on the gene expression profile of LNCaP cells
-| 
+| looks fine but this dataset is microarray.  RNASeq data would be better.
 |-
 |}
 
