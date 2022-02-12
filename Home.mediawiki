@@ -263,9 +263,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |✓ Looks good.
 |-
 | Jiyun Won
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136246 GSE136246]
-| Identification of a targetable KRAS-mutant epithelial population in non-small cell lung cancer
-| This dataset is Single cell RNASeq data.
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107637 GSE107637]
+| RUVBL1/RUVBL2 ATPase Activity Drives PAQosome Maturation, DNA Replication and Radioresistance in Lung Cancer
+| 
 |-
 | Erik Ensminger 
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164692 GSE164692] 
