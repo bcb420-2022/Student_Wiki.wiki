@@ -313,8 +313,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Daniel Heydari
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE45715 GSE45715]
-| Genome-wide analysis of BRCA1 and PALB2
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE40591 GSE40591]
+| Genome-wide analysis of BRCA1 and PALB2 [ChIP-seq and RNA-seq]
 |
 |}
 
