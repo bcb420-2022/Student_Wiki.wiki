@@ -316,6 +316,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE40591 GSE40591]
 | Genome-wide analysis of BRCA1 and PALB2 (ChIP-seq and RNA-seq)
 |
+|-
+| Xin Zhi Fang
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE119315 GSE119315]
+| RNA Sequencing Facilitates Quantitative Analysis of differentially expressed genes during human erythroipoiesis
+|
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
