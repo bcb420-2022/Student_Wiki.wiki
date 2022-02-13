@@ -293,7 +293,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |✓ Looks good.
 |-
 | Casey Hon
-| [
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE162387 GSE162387]
+| A leukemia-protective germline variant mediates chromatin module formation via transcription factor nucleation
+|
 |-
 | Luomeng Tan
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178521 GSE178521]
