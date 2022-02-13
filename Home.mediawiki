@@ -323,9 +323,9 @@ This repository wiki will be the main location for wiki updates by students in t
 | Is this single cell RNASeq or RNASeq?
 |-
 | Xiaolin Zhou
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165025 GSE165025]
-| BRD2 inhibition blocks SARS-CoV-2 infection by reducing transcription of the host cell receptor ACE2
-| doesn't look like there are enough biological replicates
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE160792 GSE160792]
+| Expanding the transcriptomic sequence space in leukaemia by RUNX1/RUNX1T1-mediated alternative splicing
+|
 |-
 | Kuai Yu
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164058 GSE164058] 
