@@ -315,7 +315,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Xin Zhi Fang
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110487 GSE110487]
 | Whole blood transcriptome analysis of Septic shock patients according to early therapy response (UPDATED 02/13 3:30PM)
-| doesn't look like there are enough biological replicates
+|
 |-
 | Zhaojing Chen
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE161627 GSE161627]
