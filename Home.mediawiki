@@ -265,7 +265,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Jiyun Won
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107637 GSE107637]
 | RUVBL1/RUVBL2 ATPase Activity Drives PAQosome Maturation, DNA Replication and Radioresistance in Lung Cancer
-| 
+| Doesn't look like there are enough biological replicates? Also, no counts data.
 |-
 | Erik Ensminger 
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164692 GSE164692] 
@@ -295,42 +295,42 @@ This repository wiki will be the main location for wiki updates by students in t
 | Casey Hon
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193168 GSE193168]
 | Mouse modeling dissecting macrophage-breast cancer communication uncovered roles of PYK2 in macrophage recruitment and breast tumorigenesis
-|
+| mouse not human.
 |-
 | Luomeng Tan
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178521 GSE178521]
 | PRMT5 inhibition increases PD-L1 expression and immunoresistance in lung cancer
-| 
+| ✓ Looks good.
 |-
 | Kara Han
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196276 GSE196276]
 | CDK4/6 inhibition suppresses p73 phosphorylation and activates DR5 to potentiate chemotherapy and immune checkpoint blockade
-|
+| Doesn't look like there are biological replicates?
 |-
 | Daniel Heydari
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE40591 GSE40591]
 | Genome-wide analysis of BRCA1 and PALB2 (ChIP-seq and RNA-seq)
-|
+| Is there any counts data?  This looks like it is the Chip-seq data.
 |-
 | Xin Zhi Fang
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE119315 GSE119315]
 | RNA Sequencing Facilitates Quantitative Analysis of differentially expressed genes during human erythroipoiesis
-|
+| doesn't look like there are enough biological replicates
 |-
 | Zhaojing Chen
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE161627 GSE161627]
 | Transcriptome analysis using RNA-seq in human mammary epithelial cells
-|
+| Is this single cell RNASeq or RNASeq?
 |-
 | Xiaolin Zhou
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165025 GSE165025]
 | BRD2 inhibition blocks SARS-CoV-2 infection by reducing transcription of the host cell receptor ACE2
-|
+| doesn't look like there are enough biological replicates
 |-
 | Kuai Yu
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164058 GSE164058] 
 | The effect of fructose on the inflammatory response of human monocytes
-|
+| ✓ Looks good.
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
