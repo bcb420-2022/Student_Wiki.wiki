@@ -293,9 +293,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |✓ Looks good.
 |-
 | Casey Hon
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193168 GSE193168]
-| Mouse modeling dissecting macrophage-breast cancer communication uncovered roles of PYK2 in macrophage recruitment and breast tumorigenesis
-| mouse not human but you already contacted me about that but just want to make sure you account for that in your report and downstream analysis. ✓ Looks good.
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196464 GSE196464]
+| Global transcriptomic analyses of pluripotent stem cell-derived airway epithelial cells at 1 and 3 days after infection with SARS-CoV-2
+|
 |-
 | Luomeng Tan
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178521 GSE178521]
