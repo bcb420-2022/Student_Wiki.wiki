@@ -263,9 +263,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |✓ Looks good.
 |-
 | Jiyun Won
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107637 GSE107637]
-| RUVBL1/RUVBL2 ATPase Activity Drives PAQosome Maturation, DNA Replication and Radioresistance in Lung Cancer
-| Doesn't look like there are enough biological replicates? Also, no counts data.
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84054 GSE84054]
+| Transcriptome profiling of ER+ breast cancer primary tumor and its tumorsphere derivative
+| 
 |-
 | Erik Ensminger 
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164692 GSE164692] 
