@@ -341,7 +341,13 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196464 GSE196464] 
 | Global transcriptomic analyses of pluripotent stem cell-derived airway epithelial cells at 1 and 3 days after infection with SARS-CoV-2
 | 
-|}
+|-
+| Kevin Lu
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181005 GSE181005] 
+| Next Generation Sequencing of sorted central memory CD4 T cells (TCM) from young and elderly severe SARS-CoV-2 patients
+| 
+|
+}
 
 == Homework Assignment - Due March 1, 2022 ==
 
