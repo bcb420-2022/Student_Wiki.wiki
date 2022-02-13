@@ -326,6 +326,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE161627 GSE161627]
 | Transcriptome analysis using RNA-seq in human mammary epithelial cells
 |
+|-
+| Xiaolin Zhou
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165025 GSE165025]
+| BRD2 inhibition blocks SARS-CoV-2 infection by reducing transcription of the host cell receptor ACE2
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
