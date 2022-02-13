@@ -331,6 +331,16 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164058 GSE164058] 
 | The effect of fructose on the inflammatory response of human monocytes
 | ✓ Looks good.
+|-
+| Kuai Yu
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164058 GSE164058] 
+| The effect of fructose on the inflammatory response of human monocytes
+| ✓ Looks good.
+|-
+| Jeffrey Chen
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196464 GSE196464] 
+| Global transcriptomic analyses of pluripotent stem cell-derived airway epithelial cells at 1 and 3 days after infection with SARS-CoV-2
+| 
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
