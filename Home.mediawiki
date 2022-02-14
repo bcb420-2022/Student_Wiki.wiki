@@ -356,7 +356,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Jeffrey Chen
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196464 GSE196464] 
 | Global transcriptomic analyses of pluripotent stem cell-derived airway epithelial cells at 1 and 3 days after infection with SARS-CoV-2 ([https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7337394.1/ Publication])
-|  <del>is there a publication for this dataset? </del>
+|  <del>is there a publication for this dataset? </del> ✓ Looks good.
 | 
 |-
 | Kevin Lu
@@ -364,7 +364,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | <del>Next Generation Sequencing of sorted central memory CD4 T cells (TCM) from young and elderly severe SARS-CoV-2 patients</del>
 <br />Differential effect of SARS-CoV-2 spike glycoprotein 1 on human bronchial and alveolar lung mucosa models: Implications on pathogenicity.
 <br /><em>updated, but doesn't have counts csv</em>
-| <del>is there a publication for this dataset? Is there counts data for this dataset?</del>
+| <del>is there a publication for this dataset? Is there counts data for this dataset?</del> It will be very difficult to analyze without count data. 
 |
 |-
 | Yuzi Li
@@ -382,7 +382,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Mengyi Shu
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153319 GSE153319] 
 | Single cell transcriptomc analysis of CD34+ cells from primary myelofibrosis patient
-| 
+| Single cell data, no replicates, no counts data.
 | 
 |}
 
