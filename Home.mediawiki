@@ -380,9 +380,9 @@ This repository wiki will be the main location for wiki updates by students in t
 | 
 |-
 | Mengyi Shu
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153319 GSE153319] 
-| Single cell transcriptomc analysis of CD34+ cells from primary myelofibrosis patient
-| Single cell data, no replicates, no counts data.
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110219 GSE110219] 
+| JAK1/2 inhibitor therapy-associated lymphomas in myelofibrosis arising from a pre-existing B-cell clone
+| 
 | 
 |}
 
