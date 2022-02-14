@@ -385,6 +385,12 @@ This repository wiki will be the main location for wiki updates by students in t
 | 
 | 
 |-
+| Sean (Dae-won) Gong
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164531 GSE164531] 
+| Identification of NEDD9 regulated genes in VCaP prostate cancer cells
+| 
+| 
+|-
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
