@@ -328,13 +328,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Kuai Yu
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164058 GSE164058] 
-| The effect of fructose on the inflammatory response of human monocytes
-| ✓ Looks good.
-|-
-| Kuai Yu
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164058 GSE164058] 
-| The effect of fructose on the inflammatory response of human monocytes
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152323 GSE152323] 
+| Gene expression analysis of RECQ1-regulated transcriptome in breast cancer cells.
 | ✓ Looks good.
 |-
 | Jeffrey Chen
