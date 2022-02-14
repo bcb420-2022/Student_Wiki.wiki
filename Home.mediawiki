@@ -303,9 +303,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | ✓ Looks good.
 |-
 | Kara Han
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196276 GSE196276]
-| CDK4/6 inhibition suppresses p73 phosphorylation and activates DR5 to potentiate chemotherapy and immune checkpoint blockade
-| Doesn't look like there are biological replicates?
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166605 GSE166605]
+| RNA-sequencing analysis of effect of miR-155 overexpression in human CD14+ monocytes
 |-
 | Daniel Heydari
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE40591 GSE40591]
