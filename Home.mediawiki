@@ -200,17 +200,20 @@ This repository wiki will be the main location for wiki updates by students in t
 !width="25%"| Student Name
 !width="25%"| GEO ID and link
 !width="25%"| Dataset Name
-!width="25%"| Notes from RI 
+!width="12%"| Notes from RI 
+!width="13%"| Link to Report 
 |-
 | Example Student
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70072 GSE70072]
 | Apoptosis enhancing drugs overcome innate platinum resistance in CA125 negative tumor initiating populations of high grade serous ovarian cancer
+|
 |
 |-
 | Emiliya Stolyarova
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE137755 GSE137755]
 | FBP2 inhibits sarcoma progression by restraining mitochondrial biogenesis
 |✓ Looks good.
+|
 |-
 | Juan De Los Rios
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166847 GSE166847]
@@ -221,11 +224,13 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164471 GSE164471]
 | Skeletal muscle transcriptome in healthy aging (https://www.nature.com/articles/s41467-021-22168-2) 
 | ✓ Looks good.
+|
 |-
 | Kilicali Isildayancan
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125664 GSE125664]
 | Serotonin-induced hyperactivity in SSRI-resistant major depressive disorder patient-derived neurons
 | ✓ Looks good.
+|
 |-
 | Jedid Ahn
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE66261 GSE66261]
@@ -236,65 +241,77 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152641 GSE152641]
 | Transcriptomic Similarities and Differences in Host Response between SARS-CoV-2 and Other Viral Infection (changed 2022/2/7 11:08AM)
 | ✓ Looks good.
+|
 |-
 | Kairen Chen
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152939 GSE152939]
 | Gene therapy of dominant CRX-Leber congenital amaurosis using patient retinal organoids I
 | ✓ Looks good.
+|
 |-
 | Yuewei Wang
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE85995 GSE85995]
 | Function and hormonal regulation of GATA3 in human first trimester placentation
 | ✓ Looks good.
+|
 |-
 | Evgeniya Gorobets
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE129943 GSE129943]
 | Transcriptomic of MKD (MUC1 kidney disease) patient compares to normal derived kidney epithelial cells
 | ✓ Looks good.
+|
 |-
 | Li Quan Soh
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178521 GSE178521]
 | PRMT5 inhibition increases PD-L1 expression and immunoresistance in lung cancer (CHANGED)
 | ✓ Looks good.
+|
 |-
 | Yijia Chen
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157194 GSE157194]
 | Atopic dermatitis displays stable and dynamic skin transcriptome signatures
 |✓ Looks good.
+|
 |-
 | Jiyun Won
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84054 GSE84054]
 | Transcriptome profiling of ER+ breast cancer primary tumor and its tumorsphere derivative
-| 
+| ✓ Looks good.
 |-
 | Erik Ensminger 
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164692 GSE164692] 
 | Unravelling Heterogeneity of Amplified Human Amniotic Fluid Stem Cells Sub-Populations
 |✓ Looks good.
+|
 |-
 | Abdula Maher
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE128603 GSE128603] 
 | Clonal evolution patterns in acute myeloid leukemia with NPM1 mutation (RNA-seq data set)
 |✓ Looks good.
+|
 |-
 | Abdula Maher
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE128603 GSE128603] 
 | Clonal evolution patterns in acute myeloid leukemia with NPM1 mutation (RNA-seq data set)
 |✓ Looks good.
+|
 |-
 | Luka Trkla
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159559 GSE159559] 
 | FAM83H-AS1 is a non-coding oncogenic driver and therapeutic target of lung adenocarcinoma
 |✓ Looks good.
+|
 |-
 | Advait Sridhar
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE173940 GSE173940] 
 | Targeting DNA topoisomerases or checkpoint kinases forces a shift in global protein homeostasis, triggering widespread protein aggregation
 |✓ Looks good.
+|
 |-
 | Casey Hon
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159539 GSE159539]
 | CRISPR activation screen identifies BCL-2 proteins and B3GNT2 as drivers of cancer resistance to T cell-mediated cytotoxicity
+| is there a publication for this dataset?
 |
 |-
 | Luomeng Tan
@@ -305,6 +322,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Kara Han
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166605 GSE166605]
 | RNA-sequencing analysis of effect of miR-155 overexpression in human CD14+ monocytes
+| ✓ Looks good.
 |
 |-
 | Daniel Heydari
@@ -315,6 +333,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Xin Zhi Fang
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110487 GSE110487]
 | Whole blood transcriptome analysis of Septic shock patients according to early therapy response (UPDATED 02/13 3:30PM)
+| ✓ Looks good.
 |
 |-
 | Zhaojing Chen
@@ -325,31 +344,37 @@ This repository wiki will be the main location for wiki updates by students in t
 | Xiaolin Zhou
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE160792 GSE160792]
 | Expanding the transcriptomic sequence space in leukaemia by RUNX1/RUNX1T1-mediated alternative splicing
+| ✓ Looks good.
 |
 |-
 | Kuai Yu
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152323 GSE152323] 
 | Gene expression analysis of RECQ1-regulated transcriptome in breast cancer cells.
 | ✓ Looks good.
+|
 |-
 | Jeffrey Chen
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196464 GSE196464] 
 | Global transcriptomic analyses of pluripotent stem cell-derived airway epithelial cells at 1 and 3 days after infection with SARS-CoV-2
+| is there a publication for this dataset?
 | 
 |-
 | Kevin Lu
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181005 GSE181005] 
 | Next Generation Sequencing of sorted central memory CD4 T cells (TCM) from young and elderly severe SARS-CoV-2 patients
-| 
+| is there a publication for this dataset? Is there counts data for this dataset?
+|
 |-
 | Yuzi Li
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE161243 GSE161243] 
 | CPT1A Over-Expression Increases Reactive Oxygen Species in the Mitochondria and Promotes Antioxidant Defenses in Prostate Cancer
-| 
+| ✓ Looks good.
+|
 |-
 | Inika Prasad
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE113863 GSE113863] 
 | An assessment of prognostic immunity markers in breast cancer
+| ✓ Looks good.
 | 
 |}
 
