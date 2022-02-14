@@ -355,7 +355,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 | Jeffrey Chen
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196464 GSE196464] 
-| Global transcriptomic analyses of pluripotent stem cell-derived airway epithelial cells at 1 and 3 days after infection with SARS-CoV-2
+| Global transcriptomic analyses of pluripotent stem cell-derived airway epithelial cells at 1 and 3 days after infection with SARS-CoV-2 ([https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7337394.1/ Publication])
 | is there a publication for this dataset?
 | 
 |-
