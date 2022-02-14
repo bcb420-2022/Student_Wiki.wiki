@@ -347,8 +347,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | 
 |-
 | Yuzi Li
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE160723 GSE160723] 
-| White Button Mushroom (Agaricus bisporus) Disrupts Androgen Receptor Signaling in Human Prostate Cancer Cells (LNCaP)
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE162104 GSE162104] 
+| PI3K-driven HER2 expression is a potential therapeutic target in colorectal cancer stem cells
 | 
 |}
 
