@@ -360,9 +360,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | 
 |-
 | Kevin Lu
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181005 GSE181005] 
-| Next Generation Sequencing of sorted central memory CD4 T cells (TCM) from young and elderly severe SARS-CoV-2 patients
-| is there a publication for this dataset? Is there counts data for this dataset?
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE185657 GSE185657] 
+| <del>Next Generation Sequencing of sorted central memory CD4 T cells (TCM) from young and elderly severe SARS-CoV-2 patients</del>
+<br />Differential effect of SARS-CoV-2 spike glycoprotein 1 on human bronchial and alveolar lung mucosa models: Implications on pathogenicity.
+<br /><em>updated, but doesn't have counts csv</em>
+| <del>is there a publication for this dataset? Is there counts data for this dataset?</del>
 |
 |-
 | Yuzi Li
