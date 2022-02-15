@@ -391,7 +391,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164531 GSE164531] 
 | Identification of NEDD9 regulated genes in VCaP prostate cancer cells
 | ✓ Looks good.
-| [https://github.com/bcb420-2022/Sean_Gong/blob/main/A1.html Report)
+| [https://github.com/bcb420-2022/Sean_Gong/blob/main/A1.html Report]
 |-
 | Kevin Li
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE124252 GSE124252]
