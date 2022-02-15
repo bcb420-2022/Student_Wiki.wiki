@@ -105,7 +105,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2022/Anna_Lai
 |-
 | Kevin Li
-| https://github.com/bcb420-2022/Kevin_Zhu/wiki
+| https://github.com/bcb420-2022/Kevin_Li/wiki
 | https://github.com/bcb420-2022/Kevin_Li
 |- 
 | Yuzi Li
@@ -397,7 +397,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE124252 GSE124252]
 | Synchrony and asynchrony between an epigenetic clock and developmental timing [RNA-Seq]
 | ✓ Looks good.
-|
+| [https://github.com/bcb420-2022/Kevin_Li/blob/main/assignment1.html Report]
 |-
 | Jerrie Feng
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135448 GSE135448]
