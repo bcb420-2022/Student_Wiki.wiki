@@ -159,6 +159,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Xinyi Xu
 | https://github.com/bcb420-2022/Xinyi_Xu/wiki
 | https://github.com/bcb420-2022/Xinyi_Xu
+| https://github.com/bcb420-2022/Xinyi_Xu/blob/main/Assignment%201%20Data%20set%20selection%20and%20initial%20Processing.nb.html
 |-
 | Kuai Yu
 | https://github.com/bcb420-2022/Kuai_Yu/wiki
