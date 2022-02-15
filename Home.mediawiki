@@ -403,6 +403,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135448 GSE135448]
 | High- and low-protein diet: effects on human hepatic fat content, autophagy, mitochondrial function and fat metabolism
 | 
+|-
+| Terrence Amponsah
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE126848 GSE126848]
+| Hepatic Transcriptome Signatures In Patients With Varying Degrees Of Non-alcoholic Fatty Liver Disease Compared To Healthy Normal-weight Individuals
 |
 |}
 
