@@ -398,6 +398,12 @@ This repository wiki will be the main location for wiki updates by students in t
 | Synchrony and asynchrony between an epigenetic clock and developmental timing [RNA-Seq]
 | ✓ Looks good.
 |
+|-
+| Jerrie Feng
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135448]
+| High- and low-protein diet: effects on human hepatic fat content, autophagy, mitochondrial function and fat metabolism
+| 
+|
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
