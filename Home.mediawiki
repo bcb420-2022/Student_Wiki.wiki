@@ -391,6 +391,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | ✓ Looks good.
 | 
 |-
+| Kevin Li
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE124252 GSE124252]
+| Synchrony and asynchrony between an epigenetic clock and developmental timing [RNA-Seq]
+|
+|
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
