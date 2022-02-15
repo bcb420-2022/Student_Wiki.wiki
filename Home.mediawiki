@@ -382,13 +382,13 @@ This repository wiki will be the main location for wiki updates by students in t
 | Mengyi Shu
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE160499 GSE160499] 
 | Nrf2 overexpression increases risk of high tumor mutation burden in acute myeloid leukemia
-| 
+| ✓ Looks good.
 | 
 |-
 | Sean (Dae-won) Gong
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164531 GSE164531] 
 | Identification of NEDD9 regulated genes in VCaP prostate cancer cells
-| 
+| ✓ Looks good.
 | 
 |-
 |}
