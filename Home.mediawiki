@@ -318,6 +318,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178521 GSE178521]
 | PRMT5 inhibition increases PD-L1 expression and immunoresistance in lung cancer
 | ✓ Looks good.
+| [https://github.com/bcb420-2022/Luomeng_Tan/blob/main/A1_notebook.html Report]
 |-
 | Kara Han
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166605 GSE166605]
