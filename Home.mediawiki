@@ -159,7 +159,6 @@ This repository wiki will be the main location for wiki updates by students in t
 | Xinyi Xu
 | https://github.com/bcb420-2022/Xinyi_Xu/wiki
 | https://github.com/bcb420-2022/Xinyi_Xu
-| https://github.com/bcb420-2022/Xinyi_Xu/blob/main/Assignment%201%20Data%20set%20selection%20and%20initial%20Processing.nb.html
 |-
 | Kuai Yu
 | https://github.com/bcb420-2022/Kuai_Yu/wiki
@@ -242,7 +241,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152641 GSE152641]
 | Transcriptomic Similarities and Differences in Host Response between SARS-CoV-2 and Other Viral Infection (changed 2022/2/7 11:08AM)
 | ✓ Looks good.
-|
+| https://github.com/bcb420-2022/Xinyi_Xu/blob/main/Assignment%201%20Data%20set%20selection%20and%20initial%20Processing.nb.html
 |-
 | Kairen Chen
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152939 GSE152939]
