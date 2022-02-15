@@ -237,6 +237,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE66261 GSE66261]
 | Expression and functions of long noncoding RNAs during human T helper cell differentiation
 | ✓ Looks good.
+|
 |-
 | Xinyi Xu
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152641 GSE152641]
@@ -278,6 +279,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84054 GSE84054]
 | Transcriptome profiling of ER+ breast cancer primary tumor and its tumorsphere derivative
 | ✓ Looks good.
+|
 |-
 | Erik Ensminger 
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164692 GSE164692] 
@@ -302,7 +304,6 @@ This repository wiki will be the main location for wiki updates by students in t
 | FAM83H-AS1 is a non-coding oncogenic driver and therapeutic target of lung adenocarcinoma
 |✓ Looks good.
 | [https://github.com/bcb420-2022/Luka_Trkla/blob/main/LukaTrklaAssignment1.html Report]
-|
 |-
 | Advait Sridhar
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE173940 GSE173940] 
@@ -332,18 +333,19 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE40591 GSE40591]
 | Genome-wide analysis of BRCA1 and PALB2 (ChIP-seq and RNA-seq)
 | Is there any counts data?  This looks like it is the Chip-seq data.
+|
 |-
 | Xin Zhi Fang
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110487 GSE110487]
 | Whole blood transcriptome analysis of Septic shock patients according to early therapy response (UPDATED 02/13 3:30PM)
 | ✓ Looks good.
 |[https://github.com/bcb420-2022/XinZhi_Fang/blob/main/A1/BCB420A1.nb.html Report]
-|
 |-
 | Zhaojing Chen
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE161627 GSE161627]
 | Transcriptome analysis using RNA-seq in human mammary epithelial cells
 | Is this single cell RNASeq or RNASeq?
+|
 |-
 | Xiaolin Zhou
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE160792 GSE160792]
