@@ -404,6 +404,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Jerrie Feng
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135448 GSE135448]
 | High- and low-protein diet: effects on human hepatic fat content, autophagy, mitochondrial function and fat metabolism
+|
 | [https://github.com/bcb420-2022/Jerrie_Feng/blob/main/A1_BCB420.Rmd Report]
 |-
 | Terrence Amponsah
