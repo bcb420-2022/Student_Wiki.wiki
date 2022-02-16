@@ -369,7 +369,7 @@ This repository wiki will be the main location for wiki updates by students in t
 <br />Differential effect of SARS-CoV-2 spike glycoprotein 1 on human bronchial and alveolar lung mucosa models: Implications on pathogenicity.
 <br /><em>updated, but doesn't have counts csv</em>
 | <del>is there a publication for this dataset? Is there counts data for this dataset?</del> It will be very difficult to analyze without count data. 
-|
+| [https://github.com/bcb420-2022/Kevin_Lu/blob/main/A1.Rmd Report]
 |-
 | Yuzi Li
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE161243 GSE161243] 
