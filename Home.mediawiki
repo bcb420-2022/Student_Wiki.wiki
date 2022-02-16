@@ -311,9 +311,10 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Casey Hon
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159539 GSE159539]
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE101521 GSE101521]
 | CRISPR activation screen identifies BCL-2 proteins and B3GNT2 as drivers of cancer resistance to T cell-mediated cytotoxicity
-| is there a publication for this dataset?
+| Whole-transcriptome brain expression and exon-usage profiling in major depression and suicide
+|
 |
 |-
 | Luomeng Tan
