@@ -308,6 +308,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE173940 GSE173940] 
 | Targeting DNA topoisomerases or checkpoint kinases forces a shift in global protein homeostasis, triggering widespread protein aggregation
 |✓ Looks good.
+|[https://github.com/bcb420-2022/Advait_Sridhar/blob/main/Assignment_1_Advait.html Report]
 |
 |-
 | Casey Hon
