@@ -312,8 +312,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Casey Hon
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE101521 GSE101521]
-| Whole-transcriptome brain expression and exon-usage profiling in major depression and suicide
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165708 GSE165708]
+| Epigenetic impairment and blunted transcriptional response to Mycobacterium tuberculosis of alveolar macrophages from persons living with HIV (RNA-Seq) [Changed at 18/02/2022 at 12:55pm]
 |
 |
 |-
