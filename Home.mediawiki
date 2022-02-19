@@ -342,8 +342,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Zhaojing Chen
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE137067 GSE137067]
-| IRF5 genetic risk variants drive myeloid-specific IRF5 hyper-activation and pre-symptomatic SLE
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE128603 GSE128603]
+| Clonal evolution patterns in acute myeloid leukemia with NPM1 mutation (RNA-seq data set) This is normalized read count. Is it ok ?
 |-
 | Xiaolin Zhou
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE160792 GSE160792]
