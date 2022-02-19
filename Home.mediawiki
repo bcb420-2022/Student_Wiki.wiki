@@ -343,7 +343,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 | Zhaojing Chen
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE123812 GSE123812]
-| Transcriptome analysis using RNA-seq in human mammary epithelial cells
+| Clonal replacement of tumor-specific T cells following PD-1 blockade [bulk RNA]
 | 
 |-
 | Xiaolin Zhou
