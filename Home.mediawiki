@@ -412,6 +412,12 @@ This repository wiki will be the main location for wiki updates by students in t
 | Hepatic Transcriptome Signatures In Patients With Varying Degrees Of Non-alcoholic Fatty Liver Disease Compared To Healthy Normal-weight Individuals
 | ✓ Looks good.
 |
+|- 
+|Sabbir Hossain
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE69078 GSE69078] 
+| Comparison of the gene expression profiles of carfilzomib-resistant derivatives versus parental human myeloma cell lines
+|
+|
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
