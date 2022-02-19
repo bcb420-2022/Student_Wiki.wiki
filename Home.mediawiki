@@ -343,7 +343,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 | Zhaojing Chen
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE137067 GSE137067]
-| IRF5 genetic risk variants drive myeloid-specific IRF5 hyper-activation and pre-symptomatic SLE| 
+| IRF5 genetic risk variants drive myeloid-specific IRF5 hyper-activation and pre-symptomatic SLE
 |-
 | Xiaolin Zhou
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE160792 GSE160792]
