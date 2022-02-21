@@ -418,6 +418,12 @@ This repository wiki will be the main location for wiki updates by students in t
 | Comparison of the gene expression profiles of carfilzomib-resistant derivatives versus parental human myeloma cell lines
 |
 |
+|-
+| Karyn Komatsu
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE162689]
+| A histological and transcriptional characterization of the pancreatic acinar tissue in type 1 diabetes
+| 
+|
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
