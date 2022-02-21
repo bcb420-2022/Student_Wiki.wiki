@@ -414,8 +414,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |- 
 |Sabbir Hossain
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE69078 GSE69078] 
-| Comparison of the gene expression profiles of carfilzomib-resistant derivatives versus parental human myeloma cell lines
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE62598 GSE62598] 
+| Granulocytic immune infiltrates are essential for the efficient formation of breast cancer liver metastases.
 |
 |
 |-
