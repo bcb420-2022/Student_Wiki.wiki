@@ -408,7 +408,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE126848 GSE126848]
 | Hepatic Transcriptome Signatures In Patients With Varying Degrees Of Non-alcoholic Fatty Liver Disease Compared To Healthy Normal-weight Individuals
 | ✓ Looks good.
-|
+| [https://github.com/bcb420-2022/Terrence_Amponsah/blob/main/A1.html Report]
 |- 
 |Sabbir Hossain
 | [placeholder] 
