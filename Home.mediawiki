@@ -422,8 +422,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Aryan Ahmad
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150392 GSE150392]
-| RNA-Seq of Human iPSC-cardiomyocytes infected with SARS-CoV-2
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE112594 GSE112594]
+| Elevated T cell levels in peripheral blood predict poor clinical response following rituximab treatment in new-onset type 1 diabetes
 | 
 |
 |}
