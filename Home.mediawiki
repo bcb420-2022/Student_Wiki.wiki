@@ -331,9 +331,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Daniel Heydari
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE149276 GSE149276]
-| Clinical characteristics and exploratory genomic analyses of germline BRCA1 or BRCA2 mutations in breast cancer (upd. 02/20)
-| Is there any counts data?  This looks like it is the Chip-seq data.
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE40591 GSE40591]
+| Genome-wide analysis of BRCA1 and PALB2 [ChIP-seq and RNA-seq]
+| 
 |-
 | Xin Zhi Fang
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110487 GSE110487]
