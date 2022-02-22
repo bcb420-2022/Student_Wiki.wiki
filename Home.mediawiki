@@ -287,15 +287,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Abdula Maher
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE128603 GSE128603] 
-| Clonal evolution patterns in acute myeloid leukemia with NPM1 mutation (RNA-seq data set)
-|✓ Looks good.
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133112 GSE133112] 
+| BCL6 mediates Chemoresistance in Acute Myeloid Leukemia
 |
-|-
-| Abdula Maher
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE128603 GSE128603] 
-| Clonal evolution patterns in acute myeloid leukemia with NPM1 mutation (RNA-seq data set)
-|✓ Looks good.
 |
 |-
 | Luka Trkla
