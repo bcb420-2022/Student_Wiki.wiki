@@ -331,8 +331,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Daniel Heydari
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE192341 GSE192341]
-| RNAseq gene expression profiles of 87 pre-treatment biopsies of breast cancer patients to study neoadjuvant treatment response
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158890 GSE158890]
+| Transcriptome analysis using Quant-RNAseq after NPM1 or HIF-1α silencing under normoxia or Hypoxia
 | 
 |-
 | Xin Zhi Fang
