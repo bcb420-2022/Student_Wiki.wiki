@@ -292,7 +292,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133112 GSE133112] 
 | BCL6 mediates Chemoresistance in Acute Myeloid Leukemia
 |
-|
+| [https://github.com/bcb420-2022/Abdula_Maher/blob/main/Assignment%201/assignment-1.nb.html Report]
 |-
 | Luka Trkla
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159559 GSE159559] 
