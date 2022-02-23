@@ -453,4 +453,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2022/Kuai_Yu/wiki/Genecode GENECODE ]
 | Kuai Yu
+|-
+| [https://github.com/bcb420-2022/Karen_Kuang/wiki/KEGG KEGG ]
+| Yinni Kuang
 |}
