@@ -456,4 +456,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2022/Karen_Kuang/wiki/KEGG KEGG ]
 | Yinni Kuang
+|-
+| [https://github.com/bcb420-2022/Emiliya_Stolyarova/wiki/Journal-Entry:-Annotation-sources MetaCyc ]
+| Emiliya Stolyarova
 |}
