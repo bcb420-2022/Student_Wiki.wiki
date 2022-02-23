@@ -375,9 +375,11 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Inika Prasad
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE113863 GSE113863] 
-| An assessment of prognostic immunity markers in breast cancer
-| ✓ Looks good.
+| <del> [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE113863 GSE113863]</del> 
+<br/> [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165883 GSE165883] 
+| <del>An assessment of prognostic immunity markers in breast cancer. (turned out to be targeted RNA-seq data of too few genes)</del> 
+<br />Recurrent Human Papillomavirus–Related Head and Neck Cancer Undergoes Metabolic Reprogramming and Is Driven by Oxidative Phosphorylation
+| <del>✓ Looks good.</del> 
 | 
 |-
 | Mengyi Shu
