@@ -427,6 +427,13 @@ This repository wiki will be the main location for wiki updates by students in t
 | Elevated T cell levels in peripheral blood predict poor clinical response following rituximab treatment in new-onset type 1 diabetes
 | 
 |
+|-
+| Kevin Gao
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE168797 GSE168797]
+| Cannabidiol Inhibits SARS-CoV-2 Replication through Induction of the Host ER Stress and Innate Immune Responses
+| 
+| [https://github.com/bcb420-2022/Kevin_Gao/blob/main/assignment1.nb.html Report]
+|- 
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
