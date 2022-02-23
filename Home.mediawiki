@@ -450,4 +450,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2021/ExampleStudent/wiki/Gene-Ontology---example-annotation-resource Gene Ontology(GO) ]
 | Example Student
+|-
+| [https://github.com/bcb420-2022/Kuai_Yu/wiki/Genecode GENECODE ]
+| Kuai Yu
 |}
