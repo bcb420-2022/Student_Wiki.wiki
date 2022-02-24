@@ -436,6 +436,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | 
 | [https://github.com/bcb420-2022/Kevin_Gao/blob/main/assignment1.nb.html Report]
 |- 
+| Rochelle (Ruoxuan) Wang
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157852 GSE157852]
+| Human Pluripotent Stem Cell-Derived Neural Cells and Brain Organoids Reveal SARS-CoV-2 Neurotropism Predominates in Choroid Plexus Epithelium
+|
+|-
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
