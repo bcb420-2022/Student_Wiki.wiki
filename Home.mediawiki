@@ -465,4 +465,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2022/Jedid_Ahn/wiki/Entry-%237:-Annotation-sources GENECODIS]
 | Jedid Ahn
+|-
+| [https://github.com/bcb420-2022/Xinyi_Xu/wiki/8.-Annotation-sources Ensembl]
+| Xu Xinyi
 |}
