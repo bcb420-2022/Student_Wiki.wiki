@@ -338,6 +338,11 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://github.com/bcb420-2022/XinZhi_Fang/blob/main/A1/BCB420A1.nb.html Report]
 |
 |-
+| Anna T. Lai
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120460 GSE120460]
+| Role of BAP1 in pancreatic cancer (ChIP-seq Human)
+| 
+|-
 | Zhaojing Chen
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE128603 GSE128603]
 | Clonal evolution patterns in acute myeloid leukemia with NPM1 mutation (RNA-seq data set) This is normalized read count. Is it ok ?
