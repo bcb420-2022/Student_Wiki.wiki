@@ -469,7 +469,7 @@ See quercus for details.
 | [https://github.com/bcb420-2022/Yuewei_Wang/wiki/Journal-entry-1---Annotation-sources DAVID]
 | Yuewei Wang 
 |-
-| [https://github.com/bcb420-2022/Jedid_Ahn/wiki/Entry-%237:-Annotation-sources GENECODIS]
+| [https://github.com/bcb420-2022/Jedid_Ahn/wiki/Entry-%237:-Annotation-sources Enrichr]
 | Jedid Ahn
 |-
 | [https://github.com/bcb420-2022/Xinyi_Xu/wiki/8.-Annotation-sources Ensembl]
