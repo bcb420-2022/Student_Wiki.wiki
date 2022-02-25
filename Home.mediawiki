@@ -422,7 +422,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://github.com/bcb420-2022/Terrence_Amponsah/blob/main/A1.html Report]
 |- 
 |Sabbir Hossain
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE176439]
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE176439 GSE176439]
 | Systematic mapping of nuclear domain-associated transcripts reveals speckles and lamina as hubs of functionally distinct retained introns
 |
 |
