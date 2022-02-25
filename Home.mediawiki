@@ -329,6 +329,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Daniel Heydari
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158890 GSE158890]
 | Transcriptome analysis using Quant-RNAseq after NPM1 or HIF-1α silencing under normoxia or Hypoxia
+|
 | [https://github.com/bcb420-2022/Daniel_Heydari/blob/main/BCB420A1_DHeydari.html Report]
 |-
 | Xin Zhi Fang
@@ -342,10 +343,13 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120460 GSE120460]
 | Role of BAP1 in pancreatic cancer (ChIP-seq Human)
 | 
+| [https://github.com/bcb420-2022/Anna_Lai/blob/main/Assignment%201/Assignment%201.nb.html Report]
 |-
 | Zhaojing Chen
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE128603 GSE128603]
-| Clonal evolution patterns in acute myeloid leukemia with NPM1 mutation (RNA-seq data set) This is normalized read count. Is it ok ?
+| Clonal evolution patterns in acute myeloid leukemia with NPM1 mutation (RNA-seq data set) This is normalized read count. 
+| Is it ok ?
+|
 |-
 | Xiaolin Zhou
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE160792 GSE160792]
