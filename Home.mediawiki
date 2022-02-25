@@ -473,4 +473,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2022/Xinyi_Xu/wiki/8.-Annotation-sources Ensembl]
 | Xu Xinyi
+|-
+| [https://github.com/bcb420-2022/Jerrie_Feng/wiki/Homework-1:-Annotation-sources MSigDB]
+| Jerrie Feng
 |}
