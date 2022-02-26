@@ -325,7 +325,6 @@ This repository wiki will be the main location for wiki updates by students in t
 | RNA-sequencing analysis of effect of miR-155 overexpression in human CD14+ monocytes
 | ✓ Looks good.
 | [https://github.com/bcb420-2022/Kara_Han/blob/main/bcb420_a1.html Report]
-|
 |-
 | Daniel Heydari
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158890 GSE158890]
