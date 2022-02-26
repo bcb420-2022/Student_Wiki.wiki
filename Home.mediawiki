@@ -492,4 +492,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2022/Juan_De_Los_Rios/wiki/Annotation-Database DrugBank]
 | Juan De Los Rios
+|-
+| [https://github.com/bcb420-2022/Kairen_Chen/wiki/Journal-5 UniProtKB]
+| Kai Ren Chen
 |}
