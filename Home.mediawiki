@@ -32,7 +32,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2022/Jeffrey_Chen/wiki
 | https://github.com/bcb420-2022/Jeffrey_Chen
 |- 
-| Kairen Chen
+| Kai Ren Chen
 | https://github.com/bcb420-2022/Kairen_Chen/wiki
 | https://github.com/bcb420-2022/Kairen_Chen
 |-
@@ -245,7 +245,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | ✓ Looks good.
 | [https://github.com/bcb420-2022/Xinyi_Xu/blob/main/Assignment%201%20Data%20set%20selection%20and%20initial%20Processing.nb.html Report]
 |-
-| Kairen Chen
+| Kai Ren Chen
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152939 GSE152939]
 | Gene therapy of dominant CRX-Leber congenital amaurosis using patient retinal organoids I
 | ✓ Looks good.
