@@ -422,8 +422,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://github.com/bcb420-2022/Terrence_Amponsah/blob/main/A1.html Report]
 |- 
 |Sabbir Hossain
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193417 GSE193417]
-| Cell-Specific Transcriptomic Analysis of CRH+ cells Identifies Unique Cellular Responses to Chronic Stress.
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE191034 GSE191034]
+| Mitochondrial respiratory chain dysfunction alters ER sterol sensing and mevalonate pathway activity
 |
 |
 |-
