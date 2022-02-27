@@ -499,7 +499,7 @@ See quercus for details.
 | [https://github.com/bcb420-2022/Luomeng_Tan/wiki/5.-Homework-Assignment---Annotation-sources:-PANTHER PANTHER]
 | Luomeng Tan
 |-
-| [https://github.com/bcb420-2022/Yijia_Chen/wiki/6.-Annotation-sources-%E2%80%90-Pfam Pfam]
+| [https://github.com/bcb420-2022/Yijia_Chen/wiki/6.-Annotation-sources-%E2%80%90-Pfam H-InvDB]
 | Yijia Chen
 |-
 | [https://github.com/bcb420-2022/Kevin_Lu/wiki/Annotation-sources UCSC]
