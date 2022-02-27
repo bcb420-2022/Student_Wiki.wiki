@@ -501,4 +501,6 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2022/Yijia_Chen/wiki/6.-Annotation-sources-%E2%80%90-Pfam Pfam]
 | Yijia Chen
-|}
+|-
+| [https://github.com/bcb420-2022/Kevin_Lu/wiki/Annotation-sources UCSC]
+| Kevin Lu }
