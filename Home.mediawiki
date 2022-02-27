@@ -504,4 +504,8 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2022/Kevin_Lu/wiki/Annotation-sources UCSC]
 | Kevin Lu
+|-
+|[https://github.com/bcb420-2022/Advait_Sridhar/wiki/Homework-1:--Annotation-Sources gnomAD]
+|Advait Sridhar
+|-
 |}
