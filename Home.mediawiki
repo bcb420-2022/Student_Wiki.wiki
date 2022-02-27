@@ -503,4 +503,5 @@ See quercus for details.
 | Yijia Chen
 |-
 | [https://github.com/bcb420-2022/Kevin_Lu/wiki/Annotation-sources UCSC]
-| Kevin Lu }
+| Kevin Lu
+|}
