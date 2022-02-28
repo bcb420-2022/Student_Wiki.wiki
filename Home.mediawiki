@@ -346,10 +346,9 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://github.com/bcb420-2022/Anna_Lai/blob/main/Assignment%201/Assignment%201.nb.html Report]
 |-
 | Zhaojing Chen
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE128603 GSE128603]
-| Clonal evolution patterns in acute myeloid leukemia with NPM1 mutation (RNA-seq data set) This is normalized read count. 
-| Is it ok ?
-|
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE128603 GSE152201]
+| RNA-seq of DEX induced and ethanol control Basal-like breast cancer cell lines
+| [https://htmlpreview.github.io/?https://github.com/bcb420-2022/Zhaojing_Chen/blob/main/A1.html Report]
 |-
 | Xiaolin Zhou
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE160792 GSE160792]
