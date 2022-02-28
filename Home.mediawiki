@@ -523,6 +523,6 @@ See quercus for details.
 | Inika Prasad
 |
 |-
-| [https://github.com/bcb420-2022/Xiaolin_Zhou/wiki/Homework-Assignment-1---Annotation-Resources ]
+| [https://github.com/bcb420-2022/Xiaolin_Zhou/wiki/Homework-Assignment-1---Annotation-Resources UCSC]
 | Xiaolin Zhou
 |}
