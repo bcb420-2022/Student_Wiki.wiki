@@ -513,6 +513,6 @@ See quercus for details.
 |[https://github.com/bcb420-2022/Terrence_Amponsah/wiki/J1-Annotation the Alliance ]
 |Terrence Amponsah
 |-
-|[https://github.com/bcb420-2022/Erik_Ensminger/wiki/J5:-Homework---Annotation-Sources EVA]
+|[https://github.com/bcb420-2022/Erik_Ensminger/wiki/J5:-Homework---Annotation-Sources dbSNP]
 | Erik Ensminger
 |}
