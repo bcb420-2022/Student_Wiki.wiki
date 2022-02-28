@@ -507,4 +507,7 @@ See quercus for details.
 |[https://github.com/bcb420-2022/Advait_Sridhar/wiki/Homework-1:--Annotation-Sources gnomAD]
 |Advait Sridhar
 |-
+|[https://github.com/bcb420-2022/Zhaojing_Chen/wiki/Annotation HGMD]
+|Zhaojing Chen
+|-
 |}
