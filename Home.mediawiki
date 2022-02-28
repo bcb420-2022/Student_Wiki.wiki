@@ -518,4 +518,7 @@ See quercus for details.
 |-
 |[https://github.com/bcb420-2022/Sean_Gong/wiki/Journal-Entry-%233:-Annotation-Resource-(FusionGDB) FusionGDB]
 | Sean (Dae-won) Gong
+|-
+| [https://github.com/bcb420-2022/Inika_Prasad/wiki/Annotation-Sources COSMIC: Cancer Gene Census]
+| Inika Prasad
 |}
