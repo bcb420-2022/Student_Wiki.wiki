@@ -510,4 +510,7 @@ See quercus for details.
 |[https://github.com/bcb420-2022/Zhaojing_Chen/wiki/Annotation HGMD]
 |Zhaojing Chen
 |-
+|[https://github.com/bcb420-2022/Terrence_Amponsah/wiki/J1-Annotation the Alliance ]
+|Terrence Amponsah
+|-
 |}
