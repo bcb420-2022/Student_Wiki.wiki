@@ -527,5 +527,4 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2022/Casey_Hon/wiki/Journal-Entry-6---Annotation-Sources CCLE]
 | Casey Hon
-|
 |}
