@@ -554,4 +554,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2022/Aryan_Ahmad/wiki/Journal-3,-Annotations Pathway Commons]
 | Aryan Ahmad
+|-
+| [https://github.com/bcb420-2022/Evgeniya_Gorobets/wiki/2.2-Finding-an-Annotation-Dataset-for-Human-Genes BioCarta ]
+| Evgeniya Gorobets
 |}
