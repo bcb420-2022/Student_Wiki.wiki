@@ -537,6 +537,6 @@ See quercus for details.
 | [https://github.com/bcb420-2022/Daniel_Heydari/wiki/3.-Annotation-Sources-(Mar-1) VARAdb]
 | Daniel Heydari
 |-
-| CTD
+| [https://github.com/bcb420-2022/XinZhi_Fang/wiki/Journal-Entry-2:-Annotation-Sources CTD]
 | Xin Zhi Fang
 |}
