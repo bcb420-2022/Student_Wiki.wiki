@@ -522,6 +522,6 @@ See quercus for details.
 | [https://github.com/bcb420-2022/Inika_Prasad/wiki/Annotation-Sources COSMIC: Cancer Gene Census]
 | Inika Prasad
 |-
-| [https://github.com/bcb420-2022/Xiaolin_Zhou/wiki/Homework-Assignment-1---Annotation-Resources UCSC]
+| [https://github.com/bcb420-2022/Xiaolin_Zhou/wiki/Homework-Assignment-1---Annotation-Resources]
 | Xiaolin Zhou
 |}
