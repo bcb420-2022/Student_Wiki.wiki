@@ -552,6 +552,6 @@ See quercus for details.
 | [https://github.com/bcb420-2022/Abdula_Maher/wiki/2.1:--Annotation-Source-Homework-Assignment Entrez (NCBI)]
 | Abdula Maher
 |-
-| [Pathway Commons]
+| [https://github.com/bcb420-2022/Aryan_Ahmad/wiki/Journal-3,-Annotations Pathway Commons]
 | Aryan Ahmad
 |}
