@@ -533,7 +533,4 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2022/Kevin_Li/wiki/H1---Annotation-sources-(OpenAnnotate) OpenAnnotate]
 | Kevin Li
-|-
-| PCAWG
-| Xin Zhi Fang
 |}
