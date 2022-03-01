@@ -557,4 +557,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2022/Evgeniya_Gorobets/wiki/2.2-Finding-an-Annotation-Dataset-for-Human-Genes BioCarta ]
 | Evgeniya Gorobets
+|-
+| [https://github.com/bcb420-2022/Mengyi_Shu/wiki/Annotation-data-set:VARAdb VARAdb ]
+| Mengyi Shu
 |}
