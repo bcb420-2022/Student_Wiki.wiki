@@ -546,6 +546,6 @@ See quercus for details.
 | [https://github.com/bcb420-2022/Karyn_Komatsu/wiki/Annotation-Source innateDB]
 | Karyn Komatsu
 |-
-| BioGPS
+| OMIM
 | Kara Han
 |}
