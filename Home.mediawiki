@@ -543,6 +543,6 @@ See quercus for details.
 | [miRTarBase](https://mirtarbase.cuhk.edu.cn/~miRTarBase/miRTarBase_2022/php/index.php)
 | Anna T. Lai
 |-
-| [innateDBhttps://github.com/bcb420-2022/Karyn_Komatsu/wiki/Annotation-Source innateDB]
+| [https://github.com/bcb420-2022/Karyn_Komatsu/wiki/Annotation-Source innateDB]
 | Karyn Komatsu
 |}
