@@ -450,6 +450,12 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 | [https://github.com/bcb420-2022/RuoXuan_Wang/blob/main/BCB420_A1.html Report]
 |-
+| Tianyan Zhou
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE162004 GSE162004]
+| YTHDF2 inhibits gastric cancer cell growth by regulating FOXC2 signaling pathway
+|
+| [https://github.com/bcb420-2022/Tianyan_Zhou/blob/main/A1.nb.html Report]
+|-
 |}
 
 == Homework Assignment - Due March 1, 2022 ==
