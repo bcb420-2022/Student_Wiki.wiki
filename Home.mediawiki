@@ -564,7 +564,7 @@ See quercus for details.
 | [https://github.com/bcb420-2022/RuoXuan_Wang/wiki/4.-Annotation-Resource:-DisGeNET DisGeNET]
 | Rochelle (Ruoxuan) Wang
 |-
-| [https://github.com/bcb420-2022/Luka_Trkla/wiki/%234---Homework-1 Bio Dataome]
+| [https://github.com/bcb420-2022/Luka_Trkla/wiki/%234---Homework-1 SIGNOR]
 | Luka Trkla
 |-
 |}
