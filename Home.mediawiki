@@ -560,4 +560,8 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2022/Mengyi_Shu/wiki/Annotation-data-set:VARAdb VARAdb ]
 | Mengyi Shu
+|-
+| [https://github.com/bcb420-2022/RuoXuan_Wang/wiki/4.-Annotation-Resource:-DisGeNET DisGeNET]
+| Rochelle (Ruoxuan) Wang
+|-
 |}
