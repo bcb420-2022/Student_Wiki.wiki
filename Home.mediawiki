@@ -225,7 +225,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164471 GSE164471]
 | Skeletal muscle transcriptome in healthy aging (https://www.nature.com/articles/s41467-021-22168-2) 
 | ✓ Looks good.
-|
+| [https://github.com/bcb420-2022/Karen_Kuang/blob/main/RNASeq-Data-Analysis-Notes.html Report]
 |-
 | Kilicali Isildayancan
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125664 GSE125664]
