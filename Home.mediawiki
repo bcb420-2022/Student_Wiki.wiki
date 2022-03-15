@@ -299,7 +299,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | FAM83H-AS1 is a non-coding oncogenic driver and therapeutic target of lung adenocarcinoma
 |✓ Looks good.
 | [https://github.com/bcb420-2022/Luka_Trkla/blob/main/LukaTrklaAssignment1.html Report]
-|
+| [https://github.com/bcb420-2022/Luka_Trkla/blob/main/LukaTrklaAssignment1.html A2 Report]
 |-
 | Advait Sridhar
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE173940 GSE173940] 
