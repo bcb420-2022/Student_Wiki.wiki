@@ -350,6 +350,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | RNA-seq of DEX induced and ethanol control Basal-like breast cancer cell lines
 |
 | [https://htmlpreview.github.io/?https://github.com/bcb420-2022/Zhaojing_Chen/blob/main/A1.html Report]
+| [https://github.com/bcb420-2022/Zhaojing_Chen/blob/main/Assignment_2.html]
 |-
 | Xiaolin Zhou
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE160792 GSE160792]
