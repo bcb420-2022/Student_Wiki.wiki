@@ -338,6 +338,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Whole blood transcriptome analysis of Septic shock patients according to early therapy response (UPDATED 02/13 3:30PM)
 | ✓ Looks good.
 |[https://github.com/bcb420-2022/XinZhi_Fang/blob/main/A1/BCB420A1.nb.html Report]
+| [https://github.com/bcb420-2022/XinZhi_Fang/blob/main/A2/A2_XinZhiFang.html A2]
 |
 |-
 | Anna T. Lai
