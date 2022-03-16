@@ -332,6 +332,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Transcriptome analysis using Quant-RNAseq after NPM1 or HIF-1α silencing under normoxia or Hypoxia
 |
 | [https://github.com/bcb420-2022/Daniel_Heydari/blob/main/BCB420A1_DHeydari.html Report]
+| [https://github.com/bcb420-2022/Daniel_Heydari/blob/main/BCB420/A2/a2_DanielHeydari.html Report2]
 |-
 | Xin Zhi Fang
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110487 GSE110487]
