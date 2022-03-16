@@ -397,6 +397,7 @@ This repository wiki will be the main location for wiki updates by students in t
 <br />Recurrent Human Papillomavirus–Related Head and Neck Cancer Undergoes Metabolic Reprogramming and Is Driven by Oxidative Phosphorylation
 | <del>✓ Looks good.</del> 
 | [https://github.com/bcb420-2022/Inika_Prasad/blob/e6b6fe0cae9574c418f682cc1486fd1d4c281855/RNotebook_20Feb.html Report]
+| [https://github.com/bcb420-2022/Inika_Prasad/blob/main/A2_InikaPrasad-InikaPrasad.html A2 Report]
 |-
 | Mengyi Shu
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE160499 GSE160499] 
