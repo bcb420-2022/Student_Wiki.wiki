@@ -286,6 +286,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Unravelling Heterogeneity of Amplified Human Amniotic Fluid Stem Cells Sub-Populations
 |✓ Looks good.
 | [https://github.com/bcb420-2022/Erik_Ensminger/blob/main/BCB420_A1_Erik_Ensminger.html Report]
+| [https://github.com/bcb420-2022/Erik_Ensminger/blob/main/BCB420_A2_Erik_Ensminger.html A2 Report]
 |
 |-
 | Abdula Maher
