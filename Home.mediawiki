@@ -454,7 +454,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE168797 GSE168797]
 | Cannabidiol Inhibits SARS-CoV-2 Replication through Induction of the Host ER Stress and Innate Immune Responses
 | 
-| [https://github.com/bcb420-2022/Kevin_Gao/blob/main/assignment1.nb.html Report]
+| [https://github.com/bcb420-2022/Kevin_Gao/blob/main/A1_KevinGao.html A1 Report]
+| [https://github.com/bcb420-2022/Kevin_Gao/blob/main/A2_KevinGao.html A2 Report]
 |- 
 | Rochelle (Ruoxuan) Wang
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157852 GSE157852]
