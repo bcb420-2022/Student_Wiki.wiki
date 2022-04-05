@@ -413,6 +413,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | Nrf2 overexpression increases risk of high tumor mutation burden in acute myeloid leukemia
 | ✓ Looks good.
 | [https://github.com/bcb420-2022/Mengyi_Shu/blob/main/Assignment1ChoseDataSet.nb.html Report]
+| [https://github.com/bcb420-2022/Mengyi_Shu/blob/main/A2.html A2 Report]
+| [https://github.com/bcb420-2022/Mengyi_Shu/blob/main/A3.Mengyi_Shu.html A3 Report]
 |-
 | Sean (Dae-won) Gong
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164531 GSE164531] 
