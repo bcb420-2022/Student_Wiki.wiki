@@ -345,8 +345,9 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110487 GSE110487]
 | Whole blood transcriptome analysis of Septic shock patients according to early therapy response (UPDATED 02/13 3:30PM)
 | ✓ Looks good.
-|[https://github.com/bcb420-2022/XinZhi_Fang/blob/main/A1/BCB420A1.nb.html Report]
+|[https://github.com/bcb420-2022/XinZhi_Fang/blob/main/A1/BCB420A1.nb.html A1]
 | [https://github.com/bcb420-2022/XinZhi_Fang/blob/main/A2/A2_XinZhiFang.html A2]
+| [https://github.com/bcb420-2022/XinZhi_Fang/blob/main/A3/A3_XinZhiFang.html A3]
 |
 |-
 | Anna T. Lai
