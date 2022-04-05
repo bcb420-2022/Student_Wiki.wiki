@@ -291,7 +291,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |✓ Looks good.
 | [https://github.com/bcb420-2022/Erik_Ensminger/blob/main/BCB420_A1_Erik_Ensminger.html Report]
 | [https://github.com/bcb420-2022/Erik_Ensminger/blob/main/BCB420_A2_Erik_Ensminger.html A2 Report]
-|
+| [ https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A3/BCB420_A3_Erik_Ensminger.html A3 Report] 
 |-
 | Abdula Maher
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133112 GSE133112] 
