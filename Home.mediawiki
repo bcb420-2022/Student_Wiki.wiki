@@ -385,6 +385,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |  <del>is there a publication for this dataset? </del> ✓ Looks good.
 | [https://github.com/bcb420-2022/Jeffrey_Chen/blob/main/jchen_A1.html A1 Report]
 | [https://github.com/bcb420-2022/Jeffrey_Chen/blob/main/A2_Jeffrey_Chen.html A2 Report]
+| [https://github.com/bcb420-2022/Jeffrey_Chen/blob/main/A3_Jeffrey_Chen.html A3 Report]
 |-
 | Kevin Lu
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE185657 GSE185657] 
