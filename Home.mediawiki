@@ -285,6 +285,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | Transcriptome profiling of ER+ breast cancer primary tumor and its tumorsphere derivative
 | ✓ Looks good.
 | [https://github.com/bcb420-2022/Jiyun_Won/blob/8c6962c50eeae754e94c0a59a3e49bc128326272/A1.html Report]
+| [https://github.com/bcb420-2022/Jiyun_Won/blob/main/A2.html A2 Report]
+| [https://github.com/bcb420-2022/Jiyun_Won/blob/main/A3.html A3 Report]
 |-
 | Erik Ensminger 
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164692 GSE164692] 
