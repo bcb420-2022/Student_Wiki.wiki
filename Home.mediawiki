@@ -369,6 +369,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | ✓ Looks good.
 | [https://htmlpreview.github.io/?https://github.com/bcb420-2022/Xiaolin_Zhou/blob/main/Assignment1.nb.html Report]
 | [https://htmlpreview.github.io/?https://github.com/bcb420-2022/Xiaolin_Zhou/blob/main/A2_XiaolinZhou.html A2 Report]
+| [https://htmlpreview.github.io/?https://github.com/bcb420-2022/Xiaolin_Zhou/blob/main/A3_XiaolinZhou.html A3 Report]
 |-
 | Kuai Yu
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152323 GSE152323] 
