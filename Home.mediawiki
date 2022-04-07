@@ -464,8 +464,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Aryan Ahmad
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE112594 GSE112594]
 | Elevated T cell levels in peripheral blood predict poor clinical response following rituximab treatment in new-onset type 1 diabetes
-| 
 |
+| [https://github.com/bcb420-2022/Aryan_Ahmad/blob/main/a1/bcb420-rmd.html A1]
+| [https://github.com/bcb420-2022/Aryan_Ahmad/blob/main/A2_AryanAhmad.html A2]
+| [https://github.com/bcb420-2022/Aryan_Ahmad/blob/main/a3/A3_AryanAhmad.html A3]
 |-
 | Kevin Gao
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE168797 GSE168797]
