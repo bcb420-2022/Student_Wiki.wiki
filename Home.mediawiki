@@ -169,8 +169,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2022/Tianyan_Zhou
 |-
 | Xinyi Zhang
-| https://github.com/bcb420-2022/Xinyi_Zhang/wiki https://github.com/Xinyi371/Xinyi_Zhang/wiki
-| https://github.com/bcb420-2022/Xinyi_Zhang https://github.com/Xinyi371/Xinyi_Zhang
+| https://github.com/Xinyi371/Xinyi_Zhang/wiki
+| https://github.com/Xinyi371/Xinyi_Zhang
 |-
 | Xiaolin Zhou
 | https://github.com/bcb420-2022/Xiaolin_Zhou/wiki
