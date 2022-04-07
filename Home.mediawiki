@@ -231,6 +231,9 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125664 GSE125664]
 | Serotonin-induced hyperactivity in SSRI-resistant major depressive disorder patient-derived neurons
 | ✓ Looks good.
+| [https://github.com/bcb420-2022/Kilicali_Isildayancan/blob/main/A1_kilicali.Rmd A1]
+| [https://github.com/bcb420-2022/Kilicali_Isildayancan/blob/main/A2_kilicali.Rmd A2]
+| [https://github.com/bcb420-2022/Kilicali_Isildayancan/blob/main/A3_kilicali.Rmd A3]
 |
 |-
 | Jedid Ahn
