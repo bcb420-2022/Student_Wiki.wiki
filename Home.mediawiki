@@ -371,6 +371,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 | [https://htmlpreview.github.io/?https://github.com/bcb420-2022/Zhaojing_Chen/blob/main/A1.html Report 1]
 | [https://github.com/bcb420-2022/Zhaojing_Chen/blob/main/Assignment_2.html Report 2]
+| [https://htmlpreview.github.io/?https://github.com/bcb420-2022/Zhaojing_Chen/blob/main/A3_ZhaojingChen.html Report 3]
 |-
 | Xiaolin Zhou
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE160792 GSE160792]
